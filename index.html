@@ -4,201 +4,350 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow, noarchive">
-<title>India IPO GMP verdict</title>
+<meta name="theme-color" content="#070b16">
+<title>GMP Verdict</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
 <style>
-:root{color-scheme:light;--color-bg:#f0f5fa;--color-panel:#ffffff;--color-fg:#0f2233;--color-fg-muted:#5a6d80;--color-border-line:#d8e2ec;--color-ok:#006300;--color-warn:#734500;--color-bad:#8e2626;--chart-0:#1d4e89;
---font-anthropic-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;--font-anthropic-serif:Georgia,"Iowan Old Style","Times New Roman",serif;
---cds-font-size-caption:13px;--cds-font-size-body:15px;--cds-font-size-heading:18px;--cds-font-size-title:28px;--cds-font-weight-medium:600;
---cds-gap-xs:6px;--cds-gap-sm:10px;--cds-gap-md:14px;--cds-gap-lg:20px;--cds-gap-xl:28px;--cds-pad-lg:16px;--cds-pad-xl:24px;--cds-radius:8px;
---cds-chart-grid:#d8e2ec;--cds-text-secondary:#5a6d80;--cds-surface-popover:#ffffff;--cds-border:#d8e2ec;--cds-shadow-popover:0 4px 14px rgba(15,34,51,.16);--cds-dur-slow:.35s;--cds-ease-out:cubic-bezier(.2,.8,.2,1)}
-@media (prefers-color-scheme:dark){:root{color-scheme:dark;--color-bg:#0b1219;--color-panel:#15202b;--color-fg:#f0efec;--color-fg-muted:#9aa3ab;--color-border-line:#2a3642;--color-ok:#25b020;--color-warn:#db9300;--color-bad:#ec7e7e;--chart-0:#608fcc;--cds-chart-grid:#2a3642;--cds-text-secondary:#9aa3ab;--cds-surface-popover:#1c2936;--cds-border:#2a3642;--cds-shadow-popover:0 4px 14px rgba(0,0,0,.5)}}
-html,body{margin:0}
-body{background:var(--color-bg);color:var(--color-fg);line-height:1.45;-webkit-text-size-adjust:100%}
-#dash-root{padding:16px;display:flex;justify-content:center}
-#dash-root > .ipo{width:100%}
+:root{color-scheme:dark;--font-anthropic-sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--cds-font-size-caption:13px;--cds-font-size-body:15px;--cds-font-size-heading:18px}
+html,body{margin:0;background:#070b16}
+body{-webkit-text-size-adjust:100%}
 [hidden]{display:none!important}
-.dash-skeleton{background:color-mix(in srgb,var(--color-fg-muted) 12%,transparent);border-radius:var(--cds-radius)}
+.ipo{--ipo-mono:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
-.ipo{--ipo-accent:var(--color-fg);display:grid;gap:var(--cds-gap-xl,28px);color:var(--color-fg);font-family:var(--font-anthropic-sans);font-size:var(--cds-font-size-body);max-width:1080px;min-width:0}
+/* One dark world: deep ink-blue ground, electric-blue accent, mono numerals. Layout: app shell, master-detail board, sticky section nav. */
+#dash-root{--dash-gutter:0}
+.ipo{--color-bg:#070b16;--color-panel:#0f1629;--ipo-raise:#172247;--color-border-line:#24325c;--color-fg:#eaf0ff;--color-fg-muted:#93a0c2;--color-ok:#2fd28b;--color-warn:#f6b13d;--color-bad:#ff6b6b;--ipo-accent:#5b8cff;--ipo-accent-2:#7ae0ff;
+  --cds-text-secondary:#93a0c2;--cds-chart-grid:#24325c;--cds-surface-popover:#1a2547;--cds-border:#2f4078;--cds-shadow-popover:0 10px 30px rgba(0,0,0,.55);
+  --ipo-display:var(--font-anthropic-sans);--ipo-mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;--ipo-r:14px;
+  color-scheme:dark;display:grid;grid-template-columns:minmax(0,1fr);gap:22px;align-content:start;min-width:0;min-height:100vh;box-sizing:border-box;padding:clamp(14px,2.2vw,32px);padding-bottom:28px;
+  color:var(--color-fg);font-family:var(--ipo-display);font-size:var(--cds-font-size-body,15px);line-height:1.45;
+  background:radial-gradient(1000px 520px at 88% -8%,rgba(91,140,255,.24),transparent 62%),radial-gradient(760px 460px at -8% 6%,rgba(122,224,255,.11),transparent 60%),var(--color-bg)}
+.ipo *,.ipo *::before,.ipo *::after{box-sizing:border-box}
 .ipo-apply,.ipo-positive{--v:var(--color-ok)}
 .ipo-borderline,.ipo-mixed{--v:var(--color-warn)}
 .ipo-skip,.ipo-negative{--v:var(--color-bad)}
 .ipo-none,.ipo-neutral{--v:var(--color-fg-muted)}
-.ipo-hero{border-radius:calc(var(--cds-radius,8px)*2);padding:var(--cds-pad-xl,24px);border:1px solid color-mix(in srgb,var(--ipo-accent) 35%,var(--color-border-line));background:radial-gradient(120% 140% at 0% 0%,color-mix(in srgb,var(--ipo-accent) 26%,var(--color-panel)) 0%,var(--color-panel) 62%);display:grid;gap:var(--cds-gap-md,12px)}
-.ipo-eyebrow{margin:0;font-size:var(--cds-font-size-caption);letter-spacing:.08em;text-transform:uppercase;color:var(--color-fg-muted)}
-.ipo-title{font-family:var(--font-anthropic-serif);font-weight:400;font-size:calc(var(--cds-font-size-title)*1.25);line-height:1.1;margin:0;text-wrap:balance}
-.ipo-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--cds-gap-sm,8px);margin:0;padding:0;list-style:none}
-.ipo-stats li{background:color-mix(in srgb,var(--color-bg) 70%,transparent);border:1px solid var(--color-border-line);border-radius:var(--cds-radius,8px);padding:10px 12px;display:grid;gap:2px;min-width:0}
-.ipo-stats b{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums;line-height:1}
-.ipo-stats span{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
-.ipo-h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0}
-.ipo-muted{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin:0}
-.ipo-sec{display:grid;gap:var(--cds-gap-sm,10px);min-width:0}
-.ipo-controls{position:sticky;top:0;z-index:3;background:var(--color-bg);padding:10px 0;display:grid;gap:10px;border-bottom:1px solid var(--color-border-line)}
+.ipo-num{font-family:var(--ipo-mono);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.ipo-muted{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption,13px);margin:0}
+.ipo-h2{font-size:var(--cds-font-size-heading,18px);font-weight:650;margin:0;letter-spacing:-.01em}
+.ipo-eyebrow{margin:0;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--color-fg-muted);font-weight:600}
+.ipo button,.ipo input{font:inherit;color:inherit}
+.ipo :is(button,input,a,summary):focus-visible{outline:2px solid var(--ipo-accent-2);outline-offset:2px}
+
+/* top bar */
+.ipo-top{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between}
+.ipo-brand{display:flex;gap:12px;align-items:center;min-width:0}
+.ipo-logo{width:42px;height:42px;flex:none;border-radius:12px;background:linear-gradient(140deg,var(--ipo-accent),#3b5bdb 55%,#1b2a6b);display:grid;place-items:center;box-shadow:0 8px 24px rgba(91,140,255,.35),inset 0 1px 0 rgba(255,255,255,.25)}
+.ipo-logo svg{width:24px;height:24px}
+.ipo-name{margin:0;font-size:20px;font-weight:750;letter-spacing:-.02em;line-height:1.1}
+.ipo-live{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;font-size:var(--cds-font-size-caption,13px);color:var(--color-fg-muted)}
+.ipo-badge{display:inline-flex;gap:8px;align-items:center;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid var(--color-border-line);white-space:nowrap}
+.ipo-dot{width:8px;height:8px;border-radius:50%;background:var(--color-ok);box-shadow:0 0 0 0 rgba(47,210,139,.6)}
+.ipo-late .ipo-dot{background:var(--color-warn);box-shadow:none}
+.ipo-icon{width:36px;height:36px;border-radius:50%;border:1px solid var(--color-border-line);background:rgba(255,255,255,.05);cursor:pointer;display:grid;place-items:center;font-size:18px;line-height:1}
+.ipo-icon:hover{background:var(--ipo-raise)}
+
+/* nav */
+.ipo-nav{display:flex;gap:4px;padding:5px;border-radius:999px;background:rgba(15,22,41,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--color-border-line);box-shadow:0 12px 34px rgba(0,0,0,.5);position:sticky;top:10px;z-index:5;justify-self:start;max-width:100%;overflow-x:auto}
+.ipo-nav button{border:0;background:none;cursor:pointer;padding:9px 18px;border-radius:999px;color:var(--color-fg-muted);font-weight:600;white-space:nowrap;min-height:40px;display:inline-flex;gap:7px;align-items:center}
+.ipo-nav button[aria-pressed="true"]{background:linear-gradient(180deg,var(--ipo-accent),#3f6fe8);color:#fff;box-shadow:0 6px 18px rgba(91,140,255,.45)}
+.ipo-count{font-family:var(--ipo-mono);font-size:11px;padding:1px 7px;border-radius:999px;background:rgba(255,255,255,.14)}
+.ipo-count:empty{display:none}
+@media (max-width:719px){.ipo-nav{order:99;top:auto;bottom:12px;justify-self:center}.ipo-nav button{padding:9px 15px;font-size:14px}.ipo{padding-bottom:16px}}
+
+/* views */
+.ipo-view{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;min-width:0;align-content:start}
+.ipo-card{background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,0)),var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--ipo-r);padding:18px;min-width:0}
+.ipo-kpis{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.ipo-kpi{background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,0)),var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--ipo-r);padding:14px 16px;display:grid;gap:4px;min-width:0;position:relative;overflow:hidden}
+.ipo-kpi::after{content:"";position:absolute;inset:auto -30% -70% auto;width:140px;height:140px;border-radius:50%;background:var(--k,var(--ipo-accent));opacity:.16;filter:blur(26px)}
+.ipo-kpi-big{font-family:var(--ipo-mono);font-size:30px;font-weight:600;line-height:1.05;letter-spacing:-.03em}
+.ipo-kpi-name{font-weight:650;overflow-wrap:anywhere;line-height:1.2}
+.ipo-kpi-wide{grid-column:span 2}
+@media (max-width:520px){.ipo-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.ipo-kpi-wide{grid-column:1/-1}.ipo-kpi-big{font-size:24px}.ipo-kpi{padding:12px}}
+.ipo-details{font-size:var(--cds-font-size-caption,13px);color:var(--color-fg-muted)}
+.ipo-details summary{cursor:pointer;color:var(--color-fg);font-weight:600;width:max-content;max-width:100%}
+.ipo-details p{margin:8px 0 0;max-width:110ch}
+
+/* controls */
+.ipo-controls{display:grid;gap:12px}
 .ipo-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.ipo-search{font:inherit;color:inherit;background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:999px;padding:8px 16px;min-height:40px;flex:1 1 180px;min-width:0}
-.ipo-chip,.ipo-sort,.ipo-link,.ipo-tab,.ipo-step,.ipo-tile,.ipo-unit{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
-.ipo-chip,.ipo-unit{border:1px solid var(--color-border-line);border-radius:999px;padding:6px 14px;min-height:36px;background:var(--color-panel)}
-.ipo-chip[aria-pressed="true"],.ipo-unit[aria-pressed="true"]{background:var(--ipo-accent);color:var(--color-bg);border-color:var(--ipo-accent)}
-.ipo :is(.ipo-chip,.ipo-sort,.ipo-link,.ipo-tab,.ipo-step,.ipo-tile,.ipo-unit,.ipo-search,.ipo-range,a):focus-visible{outline:2px solid var(--color-fg);outline-offset:2px}
-.ipo-slider{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:var(--cds-font-size-caption)}
-.ipo-range{flex:1 1 140px;min-width:0;accent-color:var(--ipo-accent)}
-.ipo-slider output{font-variant-numeric:tabular-nums;font-weight:var(--cds-font-weight-medium);min-width:3.5ch;text-align:right;font-size:var(--cds-font-size-body)}
-.ipo-msg{margin:0;padding:10px 12px;border:1px dashed var(--color-border-line);border-radius:var(--cds-radius,8px)}
-.ipo-board{display:flex;gap:var(--cds-gap-md,12px);overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 10px;min-height:190px}
-.ipo-tile{flex:0 0 min(78%,250px);scroll-snap-align:start;text-align:left;display:grid;gap:8px;align-content:start;padding:var(--cds-pad-lg,16px);border-radius:calc(var(--cds-radius,8px)*1.5);border:1px solid color-mix(in srgb,var(--v) 45%,var(--color-border-line));background:linear-gradient(165deg,color-mix(in srgb,var(--v) 20%,var(--color-panel)),var(--color-panel) 72%);min-width:0}
-.ipo-tile[aria-pressed="true"]{box-shadow:0 0 0 2px var(--v);}
+.ipo-search{background:rgba(255,255,255,.05);border:1px solid var(--color-border-line);border-radius:999px;padding:10px 18px;min-height:42px;flex:1 1 220px;min-width:0}
+.ipo-search::placeholder{color:var(--color-fg-muted)}
+.ipo-chip{border:1px solid var(--color-border-line);border-radius:999px;padding:7px 15px;min-height:38px;background:rgba(255,255,255,.04);cursor:pointer;white-space:nowrap;font-weight:550}
+.ipo-chip:hover{background:var(--ipo-raise)}
+.ipo-chip[aria-pressed="true"]{background:rgba(91,140,255,.2);border-color:var(--ipo-accent);color:#fff;box-shadow:inset 0 0 0 1px var(--ipo-accent)}
+.ipo-label{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--color-fg-muted);font-weight:650;margin:0}
+.ipo-slider{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;font-size:var(--cds-font-size-caption,13px);color:var(--color-fg-muted)}
+.ipo-range{flex:1 1 180px;min-width:0;accent-color:var(--ipo-accent)}
+.ipo-slider output{font-family:var(--ipo-mono);font-weight:600;min-width:4ch;text-align:right;font-size:var(--cds-font-size-body,15px);color:var(--color-fg)}
+.ipo-msg{margin:0;padding:14px 16px;border:1px dashed var(--color-border-line);border-radius:var(--ipo-r);color:var(--color-fg-muted)}
+
+/* board: master-detail */
+.ipo-split{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;min-width:0}
+.ipo-split > *{min-width:0}
+@media (min-width:1020px){.ipo-split{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:start}.ipo-detail{position:sticky;top:76px}}
+.ipo-board{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));min-height:170px}
+@media (max-width:719px){.ipo-board{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;margin:0 -2px}.ipo-tile{flex:0 0 min(80%,270px);scroll-snap-align:start}}
+.ipo-tile{text-align:left;display:grid;gap:10px;align-content:start;padding:16px;border-radius:var(--ipo-r);cursor:pointer;min-width:0;position:relative;overflow:hidden;
+  border:1px solid color-mix(in srgb,var(--v) 38%,var(--color-border-line));background:linear-gradient(160deg,color-mix(in srgb,var(--v) 20%,var(--color-panel)),var(--color-panel) 62%)}
+.ipo-tile[aria-pressed="true"]{border-color:var(--v);box-shadow:0 0 0 1px var(--v),0 14px 36px color-mix(in srgb,var(--v) 26%,transparent)}
 .ipo-tile span{display:block}
 .ipo-tile-top{display:flex!important;justify-content:space-between;gap:8px;align-items:center}
-.ipo-tag{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);white-space:nowrap}
-.ipo-tile-name{font-weight:var(--cds-font-weight-medium);overflow-wrap:anywhere}
-.ipo-tile-verdict{font-family:var(--font-anthropic-serif);font-size:var(--cds-font-size-title);line-height:1.05;color:var(--v)}
-.ipo-tile-nums{display:flex!important;align-items:baseline;gap:8px;font-variant-numeric:tabular-nums}
-.ipo-tile-pct{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium)}
-.ipo-star{font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);color:var(--ipo-accent)}
-.ipo-meter{position:relative;display:block;height:14px;border-radius:7px;overflow:visible}
-.ipo-meter-sm{height:8px}
+.ipo-tag{font-size:12px;color:var(--color-fg-muted);white-space:nowrap}
+.ipo-tile-name{font-weight:650;font-size:16px;overflow-wrap:anywhere;line-height:1.2}
+.ipo-tile-verdict{font-size:26px;font-weight:750;letter-spacing:-.02em;line-height:1;color:var(--v)}
+.ipo-tile-nums{display:flex!important;align-items:baseline;justify-content:space-between;gap:8px}
+.ipo-tile-pct{font-family:var(--ipo-mono);font-size:20px;font-weight:600}
+.ipo-spark{height:34px}
+.ipo-spark svg{display:block;width:100%;height:34px;overflow:visible}
+.ipo-star{font-size:12px;font-weight:650;color:var(--ipo-accent-2)}
+.ipo-meter{position:relative;display:block;height:8px;border-radius:4px}
 .ipo-zone{position:absolute;top:0;bottom:0}
-.ipo-zone:first-child{border-radius:7px 0 0 7px}
-.ipo-z-skip{background:color-mix(in srgb,var(--color-bad) 38%,var(--color-panel))}
-.ipo-z-border{background:color-mix(in srgb,var(--color-warn) 42%,var(--color-panel))}
-.ipo-z-apply{background:color-mix(in srgb,var(--color-ok) 42%,var(--color-panel));border-radius:0 7px 7px 0}
-.ipo-pin{position:absolute;top:-4px;bottom:-4px;width:4px;margin-left:-2px;border-radius:2px;background:var(--color-fg);box-shadow:0 0 0 2px var(--color-panel)}
-.ipo-mybar{position:absolute;top:-6px;bottom:-6px;width:0;border-left:2px dashed var(--ipo-accent)}
-.ipo-scale{display:flex;justify-content:space-between;gap:8px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:8px}
-.ipo-focus{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:calc(var(--cds-radius,8px)*1.5);padding:var(--cds-pad-lg,16px);display:grid;gap:var(--cds-gap-md,14px);min-height:320px;min-width:0;align-content:start}
-.ipo-focus-head{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
-.ipo-focus-name{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0;flex:1 1 100%;overflow-wrap:anywhere}
-.ipo-pill{display:inline-block;border:1px solid color-mix(in srgb,var(--v,var(--color-fg-muted)) 60%,transparent);background:color-mix(in srgb,var(--v,var(--color-fg-muted)) 14%,transparent);color:var(--v,var(--color-fg-muted));border-radius:999px;padding:1px 10px;font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);white-space:nowrap}
-.ipo-tabs{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--color-border-line)}
-.ipo-tab{padding:10px 12px;white-space:nowrap;color:var(--color-fg-muted);border-bottom:3px solid transparent;margin-bottom:-1px;min-height:40px}
-.ipo-tab[aria-selected="true"]{color:var(--color-fg);border-bottom-color:var(--ipo-accent);font-weight:var(--cds-font-weight-medium)}
-.ipo-pane{display:grid;gap:var(--cds-gap-md,14px);min-width:0}
-.ipo-banner{border-radius:var(--cds-radius,8px);padding:14px 16px;background:color-mix(in srgb,var(--v) 13%,transparent);border-left:4px solid var(--v);display:grid;gap:6px}
-.ipo-banner-word{font-family:var(--font-anthropic-serif);font-size:calc(var(--cds-font-size-title)*1.15);line-height:1;color:var(--v)}
+.ipo-zone:first-child{border-radius:4px 0 0 4px}
+.ipo-z-skip{background:color-mix(in srgb,var(--color-bad) 55%,var(--color-panel))}
+.ipo-z-border{background:color-mix(in srgb,var(--color-warn) 60%,var(--color-panel))}
+.ipo-z-apply{background:color-mix(in srgb,var(--color-ok) 60%,var(--color-panel));border-radius:0 4px 4px 0}
+.ipo-pin{position:absolute;top:-4px;bottom:-4px;width:4px;margin-left:-2px;border-radius:2px;background:#fff;box-shadow:0 0 0 2px var(--color-panel)}
+.ipo-mybar{position:absolute;top:-6px;bottom:-6px;width:0;border-left:2px dashed var(--ipo-accent-2)}
+
+/* detail */
+.ipo-detail{min-width:0}
+.ipo-focus{display:grid;gap:16px;min-height:420px;align-content:start;background:linear-gradient(180deg,color-mix(in srgb,var(--v,var(--ipo-accent)) 9%,transparent),transparent 240px),var(--color-panel);border:1px solid var(--color-border-line);border-radius:calc(var(--ipo-r) + 4px);padding:20px;min-width:0}
+.ipo-focus-head{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+.ipo-focus-title{display:flex;gap:10px;align-items:flex-start;justify-content:space-between;flex:1 1 100%}
+.ipo-focus-name{font-size:24px;font-weight:750;letter-spacing:-.02em;margin:0;overflow-wrap:anywhere;line-height:1.15}
+.ipo-watch{flex:none;border:1px solid var(--color-border-line);background:rgba(255,255,255,.05);border-radius:999px;padding:7px 13px;cursor:pointer;white-space:nowrap;font-weight:600;font-size:13px}
+.ipo-watch[aria-pressed="true"]{border-color:var(--ipo-accent-2);color:var(--ipo-accent-2);background:rgba(122,224,255,.1)}
+.ipo-pill{display:inline-block;border:1px solid color-mix(in srgb,var(--v,var(--color-fg-muted)) 55%,transparent);background:color-mix(in srgb,var(--v,var(--color-fg-muted)) 16%,transparent);color:var(--v,var(--color-fg-muted));border-radius:999px;padding:2px 11px;font-size:12px;font-weight:650;white-space:nowrap}
+.ipo-hero2{display:grid;gap:14px 22px;align-items:center}
+@media (min-width:560px){.ipo-hero2{grid-template-columns:minmax(190px,250px) minmax(0,1fr)}}
+.ipo-dial{position:relative;max-width:270px;width:100%;justify-self:center}
+.ipo-dial svg{display:block;width:100%;height:auto;overflow:visible}
+.ipo-dial-pct{font-family:var(--ipo-mono);font-size:30px;font-weight:600;fill:var(--color-fg)}
+.ipo-dial-cap{font-size:11px;fill:var(--color-fg-muted);letter-spacing:.06em;text-transform:uppercase}
+.ipo-dial-tick{font-size:10px;fill:var(--color-fg-muted);font-family:var(--ipo-mono)}
+.ipo-needle{transform-origin:0 0}
+.ipo-banner{border-radius:12px;padding:14px 16px;background:color-mix(in srgb,var(--v) 12%,transparent);border-left:4px solid var(--v);display:grid;gap:6px;min-width:0}
+.ipo-banner-word{font-size:30px;font-weight:800;letter-spacing:-.03em;line-height:1;color:var(--v)}
 .ipo-banner p{margin:0;overflow-wrap:anywhere}
-.ipo-flags{color:var(--color-warn);font-size:var(--cds-font-size-caption)}
-.ipo-label{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium);margin:0}
-.ipo-calc{border:1px solid var(--color-border-line);border-radius:var(--cds-radius,8px);padding:12px 14px;display:grid;gap:10px}
-.ipo-stepper{display:flex;align-items:center;gap:10px}
-.ipo-step{width:40px;height:40px;border-radius:50%;border:1px solid var(--color-border-line);font-size:var(--cds-font-size-heading);line-height:1;background:var(--color-bg)}
-.ipo-step:disabled{opacity:.4;cursor:default}
-.ipo-lots{font-variant-numeric:tabular-nums;font-weight:var(--cds-font-weight-medium);min-width:7ch;text-align:center}
-.ipo-kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px 14px;margin:0}
+.ipo-flags{color:var(--color-warn);font-size:var(--cds-font-size-caption,13px)}
+.ipo-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:0;padding:0;list-style:none}
+.ipo-steps li{position:relative;padding-top:20px;font-size:12px;color:var(--color-fg-muted);min-width:0}
+.ipo-steps li::before{content:"";position:absolute;top:5px;left:0;right:0;height:3px;background:var(--color-border-line)}
+.ipo-steps li::after{content:"";position:absolute;top:0;left:0;width:13px;height:13px;border-radius:50%;background:var(--color-panel);border:3px solid var(--color-border-line)}
+.ipo-steps li.ipo-done::before,.ipo-steps li.ipo-done::after{background:var(--ipo-accent);border-color:var(--ipo-accent)}
+.ipo-steps li.ipo-now::after{border-color:var(--ipo-accent-2);background:var(--ipo-accent-2);box-shadow:0 0 0 5px rgba(122,224,255,.22)}
+.ipo-steps b{display:block;color:var(--color-fg);font-weight:650;font-size:13px}
+.ipo-tabs{display:flex;gap:2px;overflow-x:auto;border-bottom:1px solid var(--color-border-line)}
+.ipo-tab{border:0;background:none;cursor:pointer;padding:11px 14px;white-space:nowrap;color:var(--color-fg-muted);border-bottom:3px solid transparent;margin-bottom:-1px;min-height:42px;font-weight:600}
+.ipo-tab[aria-selected="true"]{color:#fff;border-bottom-color:var(--ipo-accent)}
+.ipo-pane{display:grid;gap:16px;min-width:0}
+.ipo-calc{border:1px solid var(--color-border-line);border-radius:12px;padding:14px 16px;display:grid;gap:12px;background:rgba(255,255,255,.025)}
+.ipo-stepper{display:flex;align-items:center;gap:12px}
+.ipo-step{width:42px;height:42px;border-radius:50%;border:1px solid var(--color-border-line);font-size:20px;line-height:1;background:rgba(255,255,255,.06);cursor:pointer}
+.ipo-step:hover:not(:disabled){background:var(--ipo-raise)}
+.ipo-step:disabled{opacity:.35;cursor:default}
+.ipo-lots{font-family:var(--ipo-mono);font-weight:600;min-width:8ch;text-align:center}
+.ipo-kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:12px 16px;margin:0}
 .ipo-kv div{min-width:0}
-.ipo-kv dt{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
-.ipo-kv dd{margin:0;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.ipo-kv dt{color:var(--color-fg-muted);font-size:12px}
+.ipo-kv dd{margin:0;font-family:var(--ipo-mono);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
 .ipo-big{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
-.ipo-big-num{font-family:var(--font-anthropic-serif);font-weight:400;font-size:calc(var(--cds-font-size-title)*1.3);line-height:1;font-variant-numeric:tabular-nums}
-.ipo-chart{position:relative;height:180px;min-width:0}
-.ipo-chart svg{display:block;width:100%;height:180px;overflow:visible}
-.ipo-chart text{fill:var(--cds-text-secondary,var(--color-fg-muted));font-size:var(--cds-font-size-caption);font-family:var(--font-anthropic-sans)}
-.ipo-tip{position:absolute;top:0;pointer-events:none;background:var(--cds-surface-popover,var(--color-bg));border:1px solid var(--cds-border,var(--color-border-line));box-shadow:var(--cds-shadow-popover,none);border-radius:6px;padding:3px 9px;font-size:var(--cds-font-size-caption);white-space:nowrap}
-.ipo-sub{display:grid;gap:10px}
-.ipo-sub-row{display:grid;grid-template-columns:60px minmax(0,1fr) 76px;gap:10px;align-items:center;font-variant-numeric:tabular-nums}
-.ipo-sub-row span:last-child{text-align:right;font-weight:var(--cds-font-weight-medium)}
-.ipo-track{position:relative;height:16px;border-radius:8px;background:color-mix(in srgb,var(--color-fg-muted) 16%,transparent)}
-.ipo-fill{position:absolute;left:0;top:0;bottom:0;border-radius:8px;min-width:3px}
-.ipo-one{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--color-fg)}
-.ipo-scroll{overflow-x:auto;border:1px solid var(--color-border-line);border-radius:var(--cds-radius,8px);background:var(--color-panel);min-height:96px}
-.ipo-table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;white-space:nowrap}
-.ipo-table th,.ipo-table td{padding:11px 12px;text-align:right;border-bottom:1px solid var(--color-border-line)}
-.ipo-table th:first-child,.ipo-table td:first-child,.ipo-table th:nth-child(2),.ipo-table td:nth-child(2){text-align:left}
+.ipo-big-num{font-family:var(--ipo-mono);font-size:34px;font-weight:600;line-height:1;letter-spacing:-.03em}
+.ipo-chart{position:relative;height:200px;min-width:0}
+.ipo-chart svg{display:block;width:100%;height:200px;overflow:visible}
+.ipo-chart text{fill:var(--color-fg-muted);font-size:11px;font-family:var(--ipo-mono)}
+.ipo-tip{position:absolute;top:0;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:8px;padding:4px 10px;font-size:12px;white-space:nowrap;font-family:var(--ipo-mono)}
+.ipo-sub{display:grid;gap:12px}
+.ipo-sub-row{display:grid;grid-template-columns:64px minmax(0,1fr) 84px;gap:10px;align-items:center}
+.ipo-sub-row span:last-child{text-align:right;font-family:var(--ipo-mono);font-weight:600}
+.ipo-track{position:relative;height:14px;border-radius:7px;background:rgba(255,255,255,.07)}
+.ipo-fill{position:absolute;left:0;top:0;bottom:0;border-radius:7px;min-width:3px}
+.ipo-one{position:absolute;top:-4px;bottom:-4px;width:2px;background:#fff;opacity:.85}
+
+/* compare */
+.ipo-bars{display:grid;gap:12px;min-height:150px}
+.ipo-bar-row{display:grid;grid-template-columns:minmax(90px,200px) minmax(0,1fr) 84px;gap:12px;align-items:center}
+.ipo-bar-row > span:last-child{text-align:right;font-family:var(--ipo-mono);font-weight:600}
+.ipo-link{border:0;background:none;cursor:pointer;padding:0;text-align:left;font-weight:600;text-decoration:underline;text-decoration-color:var(--color-border-line);text-underline-offset:4px;overflow-wrap:anywhere;white-space:normal}
+.ipo-link:hover{text-decoration-color:var(--ipo-accent)}
+.ipo-bar-track{position:relative;height:22px;border-radius:6px;background:rgba(255,255,255,.06)}
+.ipo-bar-fill{position:absolute;left:0;top:0;bottom:0;border-radius:6px;min-width:3px;background:linear-gradient(90deg,color-mix(in srgb,var(--v) 55%,transparent),var(--v))}
+.ipo-bar-tick{position:absolute;top:-3px;bottom:-3px;width:0;border-left:2px dashed rgba(255,255,255,.7)}
+.ipo-scroll{overflow-x:auto;border:1px solid var(--color-border-line);border-radius:var(--ipo-r);background:var(--color-panel);min-height:96px}
+.ipo-table{border-collapse:collapse;width:100%;white-space:nowrap}
+.ipo-table th,.ipo-table td{padding:12px 14px;text-align:right;border-bottom:1px solid var(--color-border-line)}
+.ipo-table td{font-family:var(--ipo-mono);font-variant-numeric:tabular-nums}
+.ipo-table th:first-child,.ipo-table td:first-child,.ipo-table th:nth-child(2),.ipo-table td:nth-child(2){text-align:left;font-family:var(--ipo-display)}
 .ipo-table tr:last-child td{border-bottom:0}
-.ipo-table th{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium)}
+.ipo-table th{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--color-fg-muted);font-weight:650;background:rgba(255,255,255,.03)}
 .ipo-table tr.ipo-on td:first-child{box-shadow:inset 4px 0 0 var(--ipo-accent)}
-.ipo-sort{font-weight:inherit;text-decoration:underline dotted;text-underline-offset:3px}
-.ipo-sort[aria-pressed="true"]{color:var(--color-fg);text-decoration:underline}
-.ipo-link{text-decoration:underline;text-underline-offset:3px;text-align:left;white-space:normal}
-.ipo-news{list-style:none;margin:0;padding:0;display:grid;gap:var(--cds-gap-md,12px);grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));min-height:60px}
-.ipo-news li{background:var(--color-panel);border:1px solid var(--color-border-line);border-left:4px solid var(--v);border-radius:var(--cds-radius,8px);padding:12px 14px;display:grid;gap:6px;align-content:start;min-width:0}
-.ipo-news-top{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center}
-.ipo-news-head{font-weight:var(--cds-font-weight-medium);overflow-wrap:anywhere}
-.ipo-news a{color:inherit;text-underline-offset:3px}
-.ipo-note{max-width:70ch}
-.ipo-note p,.ipo-note ul{margin:8px 0}
-@media (max-width:480px){.ipo-hero{padding:var(--cds-pad-lg,16px)}.ipo-title{font-size:var(--cds-font-size-title)}}
+.ipo-sort{border:0;background:none;cursor:pointer;padding:0;font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;text-decoration:underline dotted;text-underline-offset:4px}
+.ipo-sort[aria-pressed="true"]{color:#fff;text-decoration:underline}
+
+/* news + rule */
+.ipo-news{list-style:none;margin:0;padding:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));min-height:60px}
+.ipo-news li{background:linear-gradient(180deg,color-mix(in srgb,var(--v) 9%,transparent),transparent 90px),var(--color-panel);border:1px solid var(--color-border-line);border-top:3px solid var(--v);border-radius:var(--ipo-r);padding:14px 16px;display:grid;gap:8px;align-content:start;min-width:0}
+.ipo-news-top{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.ipo-news-head{font-weight:650;font-size:16px;overflow-wrap:anywhere;line-height:1.3}
+.ipo-news a{color:inherit;text-decoration-color:var(--color-border-line);text-underline-offset:4px}
+.ipo-news a:hover{text-decoration-color:var(--ipo-accent)}
+.ipo-why{color:var(--color-fg-muted)}
+.ipo-why b{color:var(--color-fg);font-weight:600}
+.ipo-rule{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.ipo-rule-card{border-radius:var(--ipo-r);padding:16px;border:1px solid color-mix(in srgb,var(--v) 40%,var(--color-border-line));background:linear-gradient(160deg,color-mix(in srgb,var(--v) 14%,var(--color-panel)),var(--color-panel) 70%);display:grid;gap:6px;align-content:start}
+.ipo-rule-card h3{margin:0;font-size:20px;font-weight:750;color:var(--v)}
+.ipo-rule-card p{margin:0}
+.ipo-prose{max-width:90ch;display:grid;gap:10px}
+.ipo-prose p{margin:0}
+.ipo-foot{font-size:12px;color:var(--color-fg-muted);margin:0;max-width:110ch}
+
+.ipo .dash-skeleton{background-image:linear-gradient(100deg,rgba(255,255,255,.04) 30%,rgba(255,255,255,.1) 50%,rgba(255,255,255,.04) 70%);background-size:200% 100%;border-radius:var(--ipo-r)}
 @media (prefers-reduced-motion:no-preference){
-  .ipo-tile{transition:transform var(--cds-dur-slow,.25s) var(--cds-ease-out,ease-out),box-shadow var(--cds-dur-slow,.25s) var(--cds-ease-out,ease-out)}
+  .ipo-dot{animation:ipo-pulse 2.2s infinite}
+  .ipo-late .ipo-dot{animation:none}
+  .ipo-spin{animation:ipo-spin .8s linear infinite}
+  .ipo .dash-skeleton{animation:ipo-shimmer 1.4s linear infinite}
+  .ipo-tile{transition:transform .22s cubic-bezier(.2,.8,.2,1),box-shadow .22s,border-color .22s}
   .ipo-tile:hover{transform:translateY(-3px)}
-  .ipo-fill,.ipo-pin,.ipo-mybar{transition:width var(--cds-dur-slow,.4s) var(--cds-ease-out,ease-out),left var(--cds-dur-slow,.4s) var(--cds-ease-out,ease-out)}
-  .ipo-chip,.ipo-tab,.ipo-unit{transition:background-color .15s,color .15s,border-color .15s}
+  .ipo-fill,.ipo-bar-fill,.ipo-pin,.ipo-mybar{transition:width .5s cubic-bezier(.2,.8,.2,1),left .5s cubic-bezier(.2,.8,.2,1)}
+  .ipo-needle{transition:transform .9s cubic-bezier(.2,.9,.2,1)}
+  .ipo-chip,.ipo-tab,.ipo-nav button,.ipo-watch{transition:background-color .15s,color .15s,border-color .15s,box-shadow .15s}
 }
+@keyframes ipo-pulse{0%{box-shadow:0 0 0 0 rgba(47,210,139,.55)}70%{box-shadow:0 0 0 9px rgba(47,210,139,0)}100%{box-shadow:0 0 0 0 rgba(47,210,139,0)}}
+@keyframes ipo-spin{to{transform:rotate(360deg)}}
+@keyframes ipo-shimmer{to{background-position:-200% 0}}
 
 </style>
 </head>
 <body>
 <div id="dash-root">
 <div class="ipo" data-ipo-root>
-  <header class="ipo-hero" id="summary">
-    <p class="ipo-eyebrow">Indian IPOs, checked every weekday</p>
-    <h1 class="ipo-title">India IPO GMP verdict</h1>
-    <ul class="ipo-stats">
-      <li><b data-draw="n-live" data-source="summary" data-field="live" data-row="0">—</b><span>open or upcoming</span></li>
-      <li><b data-draw="n-today" data-source="summary" data-field="today" data-row="0">—</b><span>closing today</span></li>
-      <li><b data-draw="n-apply" data-source="summary" data-field="apply" data-row="0">—</b><span>reading Apply</span></li>
-    </ul>
-    <p class="ipo-muted">Last checked <span data-draw="ran-at" data-source="run" data-field="ran_at" data-row="0">—</span>. <span data-draw="run-note" data-source="run" data-field="note" data-row="0"></span></p>
-  </header>
-
-  <div class="ipo-controls" id="controls">
-    <div class="ipo-row">
-      <input class="ipo-search" id="ipo-q" type="search" placeholder="Find a company" aria-label="Find a company" autocomplete="off">
-      <div class="ipo-row" role="group" aria-label="Filter issues">
-        <button type="button" class="ipo-chip" data-ipo-type="" aria-pressed="true">All</button>
-        <button type="button" class="ipo-chip" data-ipo-type="Mainboard" aria-pressed="false">Mainboard</button>
-        <button type="button" class="ipo-chip" data-ipo-type="SME" aria-pressed="false">SME</button>
-        <button type="button" class="ipo-chip" data-ipo-closed aria-pressed="false">Show closed</button>
+  <header class="ipo-top" id="top">
+    <div class="ipo-brand">
+      <span class="ipo-logo" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-6 4 3 6-8"/><path d="M15 6h3.5V9.5"/><path d="M3 21h18" opacity=".55"/></svg>
+      </span>
+      <div>
+        <h1 class="ipo-name">GMP Verdict</h1>
+        <p class="ipo-eyebrow">India IPO tracker</p>
       </div>
     </div>
-    <label class="ipo-slider" for="ipo-bar">
-      <span>My Apply bar: mark issues with GMP at or above</span>
-      <input class="ipo-range" id="ipo-bar" type="range" min="0" max="60" step="1" value="15">
-      <output for="ipo-bar" data-draw="my-bar">—</output>
-    </label>
-  </div>
+    <div class="ipo-live">
+      <span class="ipo-badge" data-ipo-fresh><span class="ipo-dot"></span><span>Checked <span class="ipo-num" data-draw="ran-at" data-source="run" data-field="ran_at" data-row="0">—</span></span></span>
+      <span class="ipo-badge">Next check <span class="ipo-num" data-draw="next-check">—</span></span>
+      <button type="button" class="ipo-icon" data-ipo-refresh aria-label="Load the latest saved numbers" title="Load the latest saved numbers"><span data-ipo-spinner>↻</span></button>
+    </div>
+  </header>
 
-  <p class="ipo-msg" data-ipo-msg="error" hidden>The tracker rows did not load. Refresh the page to try again.</p>
-  <p class="ipo-msg" data-ipo-msg="empty" hidden>Nothing saved yet. The scheduled check adds issues on its next weekday run.</p>
-  <p class="ipo-msg" data-ipo-msg="none" hidden>No issues match. Clear the search, or turn on Show closed to see past verdicts.</p>
+  <nav class="ipo-nav" aria-label="Sections">
+    <button type="button" data-ipo-view="board" aria-pressed="true">Board</button>
+    <button type="button" data-ipo-view="compare" aria-pressed="false">Compare</button>
+    <button type="button" data-ipo-view="news" aria-pressed="false">News <span class="ipo-count" data-draw="news-count" data-source="summary" data-field="news" data-row="0"></span></button>
+    <button type="button" data-ipo-view="rule" aria-pressed="false">Rules</button>
+  </nav>
 
-  <section class="ipo-sec" id="board" aria-labelledby="board-h" data-ipo-live>
-    <h2 class="ipo-h2" id="board-h">Verdict board</h2>
-    <p class="ipo-muted">Tap an issue to open it below. The bar on each tile runs from Skip through Borderline to Apply; the pin is today's GMP and the dashed line is your own bar. Time left counts down to 5 pm India time on the closing day, and brokers often stop earlier.</p>
-    <div class="ipo-board dash-skeleton" data-draw="board" data-source="issues"></div>
-  </section>
+  <section class="ipo-view" id="board" data-ipo-section="board">
+    <ul class="ipo-kpis">
+      <li class="ipo-kpi"><span class="ipo-label">Open or upcoming</span><b class="ipo-kpi-big" data-draw="n-live" data-source="summary" data-field="live" data-row="0">—</b></li>
+      <li class="ipo-kpi" style="--k:var(--color-warn)"><span class="ipo-label">Closing today</span><b class="ipo-kpi-big" data-draw="n-today" data-source="summary" data-field="today" data-row="0">—</b></li>
+      <li class="ipo-kpi" style="--k:var(--color-ok)"><span class="ipo-label">Reading Apply</span><b class="ipo-kpi-big" data-draw="n-apply" data-source="summary" data-field="apply" data-row="0">—</b></li>
+      <li class="ipo-kpi ipo-kpi-wide" style="--k:var(--ipo-accent-2)"><span class="ipo-label">Strongest premium</span><b class="ipo-kpi-name" data-draw="top-gmp-name" data-source="summary" data-field="top_gmp_company" data-row="0">—</b><span class="ipo-num" data-draw="top-gmp" data-source="summary" data-field="top_gmp_pct" data-row="0">—</span></li>
+      <li class="ipo-kpi ipo-kpi-wide"><span class="ipo-label">Most subscribed</span><b class="ipo-kpi-name" data-draw="top-sub-name" data-source="summary" data-field="top_sub_company" data-row="0">—</b><span class="ipo-num" data-draw="top-sub" data-source="summary" data-field="top_sub" data-row="0">—</span></li>
+    </ul>
 
-  <section class="ipo-sec" id="focus" aria-labelledby="focus-h" data-ipo-live>
-    <h2 class="ipo-h2" id="focus-h">Selected issue</h2>
-    <div class="ipo-focus dash-skeleton" data-draw="focus" data-source="issues gmp news"></div>
-  </section>
+    <details class="ipo-details">
+      <summary>Notes from the last check</summary>
+      <p data-draw="run-note" data-source="run" data-field="note" data-row="0">—</p>
+    </details>
 
-  <section class="ipo-sec" id="compare" aria-labelledby="compare-h">
-    <h2 class="ipo-h2" id="compare-h">Compare side by side</h2>
-    <p class="ipo-muted">Tap a column name to sort and a company to open it. Deeper green means a higher number. Subscription is times subscribed: 1× means every share on offer has a bid. NII is high-net-worth bidders and QIB is institutions.</p>
-    <div class="ipo-scroll">
-      <table class="ipo-table" data-source="issues" data-row-key="id">
-        <thead>
-          <tr>
-            <th data-field="company"><button type="button" class="ipo-sort" data-ipo-sort="company" aria-pressed="false">Company</button></th>
-            <th data-field="verdict"><button type="button" class="ipo-sort" data-ipo-sort="verdict" aria-pressed="false">Verdict</button></th>
-            <th data-field="gmp_pct"><button type="button" class="ipo-sort" data-ipo-sort="gmp_pct" aria-pressed="false">GMP %</button></th>
-            <th data-field="sub_overall"><button type="button" class="ipo-sort" data-ipo-sort="sub_overall" aria-pressed="false">Overall</button></th>
-            <th data-field="sub_retail"><button type="button" class="ipo-sort" data-ipo-sort="sub_retail" aria-pressed="false">Retail</button></th>
-            <th data-field="sub_nii"><button type="button" class="ipo-sort" data-ipo-sort="sub_nii" aria-pressed="false">NII</button></th>
-            <th data-field="sub_qib"><button type="button" class="ipo-sort" data-ipo-sort="sub_qib" aria-pressed="false">QIB</button></th>
-            <th data-field="close_date"><button type="button" class="ipo-sort" data-ipo-sort="close_date" aria-pressed="true">Closes</button></th>
-          </tr>
-        </thead>
-        <tbody data-draw="rows"></tbody>
-      </table>
+    <div class="ipo-controls" id="controls">
+      <div class="ipo-row">
+        <input class="ipo-search" id="ipo-q" type="search" placeholder="Find a company" aria-label="Find a company" autocomplete="off">
+        <div class="ipo-row" role="group" aria-label="Filter issues">
+          <button type="button" class="ipo-chip" data-ipo-type="" aria-pressed="true">All</button>
+          <button type="button" class="ipo-chip" data-ipo-type="Mainboard" aria-pressed="false">Mainboard</button>
+          <button type="button" class="ipo-chip" data-ipo-type="SME" aria-pressed="false">SME</button>
+          <button type="button" class="ipo-chip" data-ipo-watchlist aria-pressed="false">★ Watchlist</button>
+          <button type="button" class="ipo-chip" data-ipo-closed aria-pressed="false">Show closed</button>
+        </div>
+      </div>
+      <div class="ipo-row" role="group" aria-label="Order issues">
+        <span class="ipo-label">Order by</span>
+        <button type="button" class="ipo-chip" data-ipo-order="close_date" aria-pressed="true">Closing soonest</button>
+        <button type="button" class="ipo-chip" data-ipo-order="gmp_pct" aria-pressed="false">Highest GMP</button>
+        <button type="button" class="ipo-chip" data-ipo-order="sub_overall" aria-pressed="false">Most subscribed</button>
+        <button type="button" class="ipo-chip" data-ipo-order="verdict" aria-pressed="false">Best verdict</button>
+      </div>
+      <label class="ipo-slider" for="ipo-bar">
+        <span>My Apply bar: mark issues with GMP at or above</span>
+        <input class="ipo-range" id="ipo-bar" type="range" min="0" max="60" step="1" value="15">
+        <output for="ipo-bar" data-draw="my-bar">—</output>
+      </label>
+    </div>
+
+    <p class="ipo-msg" data-ipo-msg="error" hidden>The saved numbers did not load. Use the reload button at the top to try again.</p>
+    <p class="ipo-msg" data-ipo-msg="empty" hidden>Nothing saved yet. The next scheduled check adds the current issues.</p>
+    <p class="ipo-msg" data-ipo-msg="none" hidden>No issues match. Clear the search or filters, or turn on Show closed to see past verdicts.</p>
+
+    <div class="ipo-split" data-ipo-live>
+      <div>
+        <div class="ipo-board dash-skeleton" data-draw="board" data-source="issues gmp"></div>
+        <p class="ipo-muted" style="margin-top:12px">Each bar runs from Skip through Borderline to Apply. The white pin is the latest GMP and the dashed line is your own bar. Time left counts down to 5 pm India time on the closing day; brokers often stop earlier.</p>
+      </div>
+      <div class="ipo-detail" id="focus">
+        <div class="ipo-focus dash-skeleton" data-draw="focus" data-source="issues gmp news"></div>
+      </div>
     </div>
   </section>
 
-  <section class="ipo-sec" id="news" aria-labelledby="news-h">
-    <h2 class="ipo-h2" id="news-h">News that could move a listing</h2>
-    <p class="ipo-muted">Each item carries the scheduled check's own reading of its probable impact. Treat that reading as an opinion.</p>
+  <section class="ipo-view" id="compare" data-ipo-section="compare" hidden>
+    <div class="ipo-card" style="display:grid;gap:16px">
+      <div>
+        <h2 class="ipo-h2">Side by side</h2>
+        <p class="ipo-muted">Pick a measure. Tap a company to open it on the board. Dashed lines mark where Borderline and Apply begin on the GMP view, and 1× on the subscription views.</p>
+      </div>
+      <div class="ipo-row" role="group" aria-label="Measure to compare">
+        <button type="button" class="ipo-chip" data-ipo-metric="gmp_pct" aria-pressed="true">GMP %</button>
+        <button type="button" class="ipo-chip" data-ipo-metric="sub_overall" aria-pressed="false">Overall subscription</button>
+        <button type="button" class="ipo-chip" data-ipo-metric="sub_retail" aria-pressed="false">Retail</button>
+        <button type="button" class="ipo-chip" data-ipo-metric="sub_nii" aria-pressed="false">NII</button>
+        <button type="button" class="ipo-chip" data-ipo-metric="sub_qib" aria-pressed="false">QIB</button>
+      </div>
+      <div class="ipo-bars" data-draw="bars" data-source="issues"></div>
+    </div>
+    <div>
+      <p class="ipo-muted" style="margin-bottom:10px">Tap a column name to sort. Subscription is times subscribed: 1× means every share on offer has a bid. NII is high-net-worth bidders and QIB is institutions.</p>
+      <div class="ipo-scroll">
+        <table class="ipo-table" data-source="issues" data-row-key="id">
+          <thead>
+            <tr>
+              <th data-field="company"><button type="button" class="ipo-sort" data-ipo-sort="company" aria-pressed="false">Company</button></th>
+              <th data-field="verdict"><button type="button" class="ipo-sort" data-ipo-sort="verdict" aria-pressed="false">Verdict</button></th>
+              <th data-field="gmp_pct"><button type="button" class="ipo-sort" data-ipo-sort="gmp_pct" aria-pressed="false">GMP %</button></th>
+              <th data-field="sub_overall"><button type="button" class="ipo-sort" data-ipo-sort="sub_overall" aria-pressed="false">Overall</button></th>
+              <th data-field="sub_retail"><button type="button" class="ipo-sort" data-ipo-sort="sub_retail" aria-pressed="false">Retail</button></th>
+              <th data-field="sub_nii"><button type="button" class="ipo-sort" data-ipo-sort="sub_nii" aria-pressed="false">NII</button></th>
+              <th data-field="sub_qib"><button type="button" class="ipo-sort" data-ipo-sort="sub_qib" aria-pressed="false">QIB</button></th>
+              <th data-field="min_invest"><button type="button" class="ipo-sort" data-ipo-sort="min_invest" aria-pressed="false">Min. application</button></th>
+              <th data-field="close_date"><button type="button" class="ipo-sort" data-ipo-sort="close_date" aria-pressed="true">Closes</button></th>
+            </tr>
+          </thead>
+          <tbody data-draw="rows"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ipo-view" id="news" data-ipo-section="news" hidden>
+    <div>
+      <h2 class="ipo-h2">News that could move a listing</h2>
+      <p class="ipo-muted">Each item carries the scheduled check's own reading of its probable impact. Treat that reading as an opinion.</p>
+    </div>
     <div class="ipo-row" role="group" aria-label="Filter news by impact">
       <button type="button" class="ipo-chip" data-ipo-impact="" aria-pressed="true">All news</button>
       <button type="button" class="ipo-chip" data-ipo-impact="Positive" aria-pressed="false">Positive</button>
@@ -210,63 +359,83 @@ body{background:var(--color-bg);color:var(--color-fg);line-height:1.45;-webkit-t
     <ul class="ipo-news dash-skeleton" data-draw="news"></ul>
   </section>
 
-  <details class="ipo-note" id="rule">
-    <summary>How the verdict is worked out</summary>
-    <p>The scheduled check takes the middle GMP reading across trackers and divides it by the top of the price band.</p>
-    <ul>
-      <li>Apply: <b data-draw="rule" data-ipo-rule="Mainboard:1">—</b> or more for a mainboard issue, <b data-draw="rule" data-ipo-rule="SME:1">—</b> or more for an SME issue, with at least three trackers reporting and the premium within a quarter of its three-day peak.</li>
-      <li>Borderline: from <b data-draw="rule" data-ipo-rule="Mainboard:0">—</b> for mainboard and from <b data-draw="rule" data-ipo-rule="SME:0">—</b> for SME, up to the Apply level, or a higher premium that is falling or that trackers disagree on.</li>
-      <li>Skip: anything lower.</li>
-      <li>No verdict: fewer than two trackers have a reading from the last 24 hours.</li>
-    </ul>
-    <p>A verdict is Final only on the day bidding closes. Before that it is Preliminary and can change. Subscription, share counts and news are context and raise flags, but they do not change the verdict. Your own Apply bar only adds a mark on this page.</p>
-    <p>SEBI told exchanges and brokers on 16 December 2026 to stop publishing GMP. The numbers here come from small independent trackers and cannot be verified. This page is a mechanical reading of an unofficial number. It is not investment advice and says nothing about a company's fundamentals.</p>
-  </details>
+  <section class="ipo-view" id="rule" data-ipo-section="rule" hidden>
+    <div>
+      <h2 class="ipo-h2">How the verdict is worked out</h2>
+      <p class="ipo-muted">Each check takes the middle GMP reading across trackers and divides it by the top of the price band.</p>
+    </div>
+    <div class="ipo-rule">
+      <div class="ipo-rule-card ipo-apply"><h3>Apply</h3><p><b class="ipo-num" data-draw="rule" data-ipo-rule="Mainboard:1">—</b> or more for a mainboard issue, <b class="ipo-num" data-draw="rule" data-ipo-rule="SME:1">—</b> or more for an SME issue.</p><p class="ipo-muted">Needs at least three trackers reporting, and the premium within a quarter of its three-day peak.</p></div>
+      <div class="ipo-rule-card ipo-borderline"><h3>Borderline</h3><p>From <b class="ipo-num" data-draw="rule" data-ipo-rule="Mainboard:0">—</b> for mainboard and <b class="ipo-num" data-draw="rule" data-ipo-rule="SME:0">—</b> for SME, up to the Apply level.</p><p class="ipo-muted">Also a higher premium that is falling, or one the trackers disagree on.</p></div>
+      <div class="ipo-rule-card ipo-skip"><h3>Skip</h3><p>Anything lower, including no premium at all.</p></div>
+      <div class="ipo-rule-card ipo-none"><h3>No verdict</h3><p>Fewer than two trackers have a reading from the last 24 hours.</p></div>
+    </div>
+    <div class="ipo-prose">
+      <p>A verdict is Final only on the day bidding closes. Before that it is Preliminary and can change with every check. Subscription, share counts and news are context and raise flags, but they do not change the verdict. Your own Apply bar and your watchlist are saved in this browser only.</p>
+      <p>Checks run on weekdays in the morning and late afternoon, India time. The reload button loads whatever the last check saved; it does not start a new check.</p>
+      <p>SEBI told exchanges and brokers on 16 December 2026 to stop publishing GMP. The numbers here come from small independent trackers and cannot be verified.</p>
+    </div>
+  </section>
+
+  <p class="ipo-foot">A mechanical reading of an unofficial number. Not investment advice, and it says nothing about a company's fundamentals.</p>
 </div>
 </div>
 <script src="d3.min.js"></script>
 <script>
 // Stand-in for the dashboard runtime: loads data.json (rewritten by each scheduled check) and serves its rows to the page script below.
 (function () {
-  var saved = null, failed = false, draws = {}, calcs = {}, watchers = [];
+  var saved = null, failed = false, busy = false, draws = {}, calcs = {}, watchers = [];
   function run(name) {
     document.querySelectorAll('[data-draw="' + name + '"]').forEach(function (el) {
       try { draws[name](el); } catch (e) { console.error(name, e); }
     });
   }
   function all() { watchers.forEach(function (fn) { fn(); }); Object.keys(draws).forEach(run); }
+  function load() {
+    if (busy) return;
+    busy = true;
+    if (saved) all();
+    fetch('data.json?t=' + Date.now(), {cache: 'no-store'})
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (j) { saved = j; failed = false; })
+      .catch(function (e) { console.error(e); failed = !saved; })
+      .then(function () { busy = false; all(); });
+  }
   window.dash = {
-    colors: ['var(--chart-0)'],
+    colors: ['var(--ipo-accent)'],
     data: function (id) {
       var state = failed ? 'error' : 'loading';
-      if (calcs[id]) return saved ? {status: 'ok', data: calcs[id].fn.apply(null, calcs[id].inputs.map(function (i) { return saved[i] || []; }))} : {status: state, data: null};
-      return saved ? {status: 'ok', data: saved[id] || []} : {status: state, data: []};
+      if (calcs[id]) return saved ? {status: 'ok', refreshing: busy, data: calcs[id].fn.apply(null, calcs[id].inputs.map(function (i) { return saved[i] || []; }))} : {status: state, data: null};
+      return saved ? {status: 'ok', refreshing: busy, data: saved[id] || []} : {status: state, data: []};
     },
     calc: function (id, def) { calcs[id] = def; },
     onData: function (fn) { watchers.push(fn); fn(); },
     draw: function (name, fn) { if (fn) draws[name] = fn; if (draws[name]) run(name); },
+    refresh: load,
+    setLink: function (name) { try { history.replaceState(null, '', '#' + name); } catch (e) { /* optional */ } },
   };
-  fetch('data.json?t=' + Date.now(), {cache: 'no-store'})
-    .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-    .then(function (j) { saved = j; all(); })
-    .catch(function (e) { console.error(e); failed = true; all(); });
+  load();
   var timer;
   window.addEventListener('resize', function () { clearTimeout(timer); timer = setTimeout(all, 150); });
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) load(); });
 })();
 </script>
 <script>
 
 const RULE = {Mainboard: [5, 15], SME: [10, 25]};
+const SLOTS = [[9, 41], [16, 41]]; // weekday check times, India time
+const VIEWS = ['board', 'compare', 'news', 'rule'];
 const ruleFor = (r) => RULE[r.type] || RULE.Mainboard;
 const todayIST = () => new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Kolkata'}).format(new Date());
 const parseDay = d3.utcParse('%Y-%m-%d');
 const fmtDay = d3.utcFormat('%-d %b');
 const asDay = (s) => (s ? parseDay(String(s).slice(0, 10)) : null);
 const day = (s) => { const d = asDay(s); return d ? fmtDay(d) : '—'; };
-const stamp = (s) => {
-  const d = new Date(s);
+const stamp = (s, withDay) => {
+  const d = s instanceof Date ? s : new Date(s);
   if (!s || isNaN(d)) return '—';
-  return new Intl.DateTimeFormat('en-IN', {timeZone: 'Asia/Kolkata', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit'}).format(d) + ' IST';
+  const o = withDay ? {weekday: 'short', hour: 'numeric', minute: '2-digit'} : {day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit'};
+  return new Intl.DateTimeFormat('en-IN', Object.assign({timeZone: 'Asia/Kolkata'}, o)).format(d) + ' IST';
 };
 const num = (v) => (v === null || v === undefined || v === '' || isNaN(+v) ? null : +v);
 const grouped = (v, dp) => num(v).toLocaleString('en-IN', {maximumFractionDigits: dp === undefined ? 2 : dp});
@@ -282,6 +451,10 @@ const shortCount = (v) => {
   if (n >= 1e5) return ' (' + (n / 1e5).toFixed(2) + ' lakh)';
   return '';
 };
+const span = (ms) => {
+  const m = Math.max(0, Math.floor(ms / 6e4)), d = Math.floor(m / 1440), h = Math.floor((m % 1440) / 60);
+  return d > 0 ? d + 'd ' + h + 'h' : h > 0 ? h + 'h ' + (m % 60) + 'm' : (m % 60) + 'm';
+};
 const safeUrl = (u) => (typeof u === 'string' && /^https:\/\//.test(u) ? u : null);
 const wordClass = (s) => 'ipo-' + (String(s || 'none').toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '') || 'none');
 const verdictClass = (v) => ({apply: 'ipo-apply', borderline: 'ipo-borderline', skip: 'ipo-skip'}[String(v || '').toLowerCase()] || 'ipo-none');
@@ -291,9 +464,24 @@ const pref = {
   get(k, d) { try { const v = localStorage.getItem('ipo-' + k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem('ipo-' + k, JSON.stringify(v)); } catch (e) { /* storage is optional */ } },
 };
-const savedBar = +pref.get('bar', 15);
-const state = {type: '', closed: false, q: '', sort: 'close_date', dir: 1, pick: null, tab: 'verdict', unit: 'pct', impact: '', lots: {},
-  bar: isFinite(savedBar) ? Math.max(0, Math.min(60, savedBar)) : 15};
+const savedBar = +pref.get('bar', 15), savedWatch = pref.get('watch', []);
+const state = {view: 'board', type: '', closed: false, watchOnly: false, q: '', sort: 'close_date', dir: 1, pick: null, tab: 'verdict', unit: 'pct', metric: 'gmp_pct', impact: '', lots: {}, dialFor: null,
+  bar: isFinite(savedBar) ? Math.max(0, Math.min(60, savedBar)) : 15, watch: new Set(Array.isArray(savedWatch) ? savedWatch.map(String) : [])};
+
+// schedule helpers work in a clock shifted to India time (UTC+5:30, no daylight saving)
+const IST = 5.5 * 36e5;
+function slotNear(dir) {
+  const now = Date.now() + IST, base = new Date(now);
+  let best = null;
+  for (let d = 0; d <= 7; d++) {
+    const dayStart = Date.UTC(base.getUTCFullYear(), base.getUTCMonth(), base.getUTCDate() + dir * d);
+    const wd = new Date(dayStart).getUTCDay();
+    if (wd === 0 || wd === 6) continue;
+    const slots = SLOTS.map(([h, m]) => dayStart + (h * 60 + m) * 6e4).filter((t) => (dir > 0 ? t > now : t <= now));
+    if (slots.length) { best = dir > 0 ? Math.min(...slots) : Math.max(...slots); break; }
+  }
+  return best === null ? null : new Date(best - IST);
+}
 
 function until(r) {
   const at = (d, t) => (d ? new Date(String(d).slice(0, 10) + 'T' + t + ':00+05:30') : null);
@@ -302,14 +490,14 @@ function until(r) {
   const now = Date.now();
   if (now >= close) return num(r.list_price) !== null ? {key: 'listed', text: 'Listed'} : {key: 'closed', text: 'Bidding closed'};
   if (open && !isNaN(open) && now < open) return {key: 'upcoming', text: 'Opens ' + day(r.open_date)};
-  const m = Math.floor((close - now) / 6e4), d = Math.floor(m / 1440), h = Math.floor((m % 1440) / 60);
-  return {key: 'open', text: d > 0 ? d + 'd ' + h + 'h left' : h > 0 ? h + 'h ' + (m % 60) + 'm left' : (m % 60) + 'm left'};
+  return {key: 'open', text: span(close - now) + ' left'};
 }
 const isPast = (r) => ['closed', 'listed'].includes(until(r).key);
+const clears = (r) => num(r.gmp_pct) !== null && num(r.gmp_pct) >= state.bar;
 
 function shown(rows) {
   const q = state.q.trim().toLowerCase();
-  const out = rows.filter((r) => (!state.type || r.type === state.type) && (state.closed || !isPast(r)) && (!q || String(r.company || r.id).toLowerCase().includes(q)));
+  const out = rows.filter((r) => (!state.type || r.type === state.type) && (state.closed || !isPast(r)) && (!state.watchOnly || state.watch.has(r.id)) && (!q || String(r.company || r.id).toLowerCase().includes(q)));
   const key = state.sort;
   const val = (r) => (key === 'verdict' ? verdictRank(r.verdict) : key === 'company' || key === 'close_date' ? String(r[key] || '') : num(r[key]));
   return out.sort((a, b) => {
@@ -328,8 +516,8 @@ function make(tag, cls, text) {
   if (text !== undefined && text !== null) e.textContent = text;
   return e;
 }
-function press(tag, cls, text, key, fn) {
-  const b = make(tag, cls, text);
+function press(cls, text, key, fn) {
+  const b = make('button', cls, text);
   b.type = 'button';
   b.dataset.ipoKey = key;
   b.addEventListener('click', fn);
@@ -345,46 +533,60 @@ const cell = (r, field, text, cls) => mark(make('span', cls, text), 'issues', fi
 function refocus(key) {
   document.querySelectorAll('[data-ipo-key]').forEach((e) => { if (e.dataset.ipoKey === key) e.focus({preventScroll: true}); });
 }
+const historyOf = (rows, id) => rows.filter((p) => p.slug === id).map((p) => ({date: p.date, gmp: num(p.gmp), gmp_pct: num(p.gmp_pct)})).sort((a, b) => String(a.date).localeCompare(String(b.date)));
+const byNewest = (rows) => rows.slice().sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
 
 dash.calc('summary', {
-  inputs: ['issues'],
+  inputs: ['issues', 'news'],
   title: 'Issues at a glance',
-  description: 'Counts issues that are open or upcoming, issues whose bidding closes today in India time, and open or upcoming issues whose verdict reads Apply.',
-  fn: (issues) => {
+  description: 'Counts open or upcoming issues, issues closing today in India time and those reading Apply; names the open issue with the highest GMP % and the one with the highest overall subscription; counts saved news items.',
+  fn: (issues, news) => {
     const today = new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Kolkata'}).format(new Date());
+    const n = (v) => (v === null || v === undefined || v === '' || isNaN(+v) ? null : +v);
     const live = issues.filter((r) => String(r.close_date || '').slice(0, 10) >= today);
+    const top = (f) => live.filter((r) => n(r[f]) !== null).sort((a, b) => n(b[f]) - n(a[f]))[0] || null;
+    const g = top('gmp_pct'), s = top('sub_overall');
     return [{
       live: live.length,
       today: live.filter((r) => String(r.close_date).slice(0, 10) === today).length,
       apply: live.filter((r) => String(r.verdict || '').toLowerCase() === 'apply').length,
+      top_gmp_company: g ? g.company : null, top_gmp_pct: g ? n(g.gmp_pct) : null,
+      top_sub_company: s ? s.company : null, top_sub: s ? n(s.sub_overall) : null,
+      news: news.length,
     }];
   },
 });
 
-function stat(el, field) {
+function sumRow() {
   const s = dash.data('summary');
-  const row = s.status === 'ok' && Array.isArray(s.data) ? s.data[0] : null;
-  el.textContent = row ? String(row[field]) : '—';
+  return s.status === 'ok' && Array.isArray(s.data) ? s.data[0] : null;
 }
-dash.draw('n-live', (el) => stat(el, 'live'));
-dash.draw('n-today', (el) => stat(el, 'today'));
-dash.draw('n-apply', (el) => stat(el, 'apply'));
+const stat = (name, field, fmt) => dash.draw(name, (el) => { const r = sumRow(); el.textContent = r && r[field] !== null && r[field] !== undefined ? fmt(r[field]) : '—'; });
+stat('n-live', 'live', String);
+stat('n-today', 'today', String);
+stat('n-apply', 'apply', String);
+stat('top-gmp-name', 'top_gmp_company', String);
+stat('top-gmp', 'top_gmp_pct', pct);
+stat('top-sub-name', 'top_sub_company', String);
+stat('top-sub', 'top_sub', times);
+dash.draw('news-count', (el) => { const r = sumRow(); el.textContent = r && r.news ? String(r.news) : ''; });
 function runRow() {
   const g = dash.data('run');
   return g.status === 'ok' && g.data.length ? g.data[0] : null;
 }
 dash.draw('ran-at', (el) => { const r = runRow(); el.textContent = r ? stamp(r.ran_at) : '—'; });
-dash.draw('run-note', (el) => { const r = runRow(); el.textContent = r && r.note ? String(r.note) : ''; });
+dash.draw('run-note', (el) => { const r = runRow(); el.textContent = r && r.note ? String(r.note) : 'No notes saved.'; });
+dash.draw('next-check', (el) => { const t = slotNear(1); el.textContent = t ? stamp(t, true) + ' · in ' + span(t - Date.now()) : '—'; });
 dash.draw('my-bar', (el) => { el.textContent = state.bar + '%'; });
 dash.draw('rule', (el) => {
   const [seg, i] = String(el.dataset.ipoRule || '').split(':');
   el.textContent = RULE[seg] ? RULE[seg][+i] + '%' : '—';
 });
 
-function meter(r, small) {
+function meter(r) {
   const [low, high] = ruleFor(r), g = num(r.gmp_pct);
   const top = Math.max(high * 2, (g || 0) * 1.15, state.bar * 1.1);
-  const m = make('span', 'ipo-meter' + (small ? ' ipo-meter-sm' : ''));
+  const m = make('span', 'ipo-meter');
   const zone = (cls, from, to) => { const s = make('span', 'ipo-zone ' + cls); s.style.left = (from / top) * 100 + '%'; s.style.width = ((to - from) / top) * 100 + '%'; return s; };
   m.append(zone('ipo-z-skip', 0, low), zone('ipo-z-border', low, high), zone('ipo-z-apply', high, top));
   const mine = make('span', 'ipo-mybar');
@@ -396,37 +598,102 @@ function meter(r, small) {
   return m;
 }
 function timeTag(r, cls) {
-  const t = make('span', cls || 'ipo-tag', until(r).text);
+  const t = make('span', cls || 'ipo-tag ipo-num', until(r).text);
   t.dataset.ipoUntil = r.id;
   t.ipoRow = r;
   return t;
 }
-const clears = (r) => num(r.gmp_pct) !== null && num(r.gmp_pct) >= state.bar;
+function sparkline(pts) {
+  const box = make('span', 'ipo-spark');
+  const data = pts.filter((p) => p.gmp_pct !== null);
+  if (data.length < 2) return box;
+  const w = 200, h = 34, x = d3.scaleLinear().domain([0, data.length - 1]).range([2, w - 4]);
+  const y = d3.scaleLinear().domain([Math.min(0, d3.min(data, (p) => p.gmp_pct)), Math.max(1, d3.max(data, (p) => p.gmp_pct))]).range([h - 3, 4]);
+  const svg = d3.create('svg').attr('viewBox', '0 0 ' + w + ' ' + h).attr('preserveAspectRatio', 'none').attr('aria-hidden', 'true');
+  svg.append('path').attr('d', d3.area().x((p, i) => x(i)).y0(h).y1((p) => y(p.gmp_pct))(data)).style('fill', 'var(--v)').style('opacity', 0.16);
+  svg.append('path').attr('d', d3.line().x((p, i) => x(i)).y((p) => y(p.gmp_pct))(data)).style('fill', 'none').style('stroke', 'var(--v)').style('stroke-width', 2).attr('vector-effect', 'non-scaling-stroke');
+  box.append(svg.node());
+  return box;
+}
 
-function select(id, scroll, key) {
-  state.pick = id;
+function show(view, link) {
+  state.view = VIEWS.includes(view) ? view : 'board';
+  document.querySelectorAll('[data-ipo-section]').forEach((s) => { s.hidden = s.dataset.ipoSection !== state.view; });
+  document.querySelectorAll('[data-ipo-view]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.ipoView === state.view)));
+  if (link !== false && dash.setLink) dash.setLink(state.view);
   redraw();
+}
+function select(id, key) {
+  state.pick = id;
+  if (state.view !== 'board') show('board'); else redraw();
   if (key) refocus(key);
-  if (scroll) document.querySelectorAll('#focus').forEach((s) => s.scrollIntoView({behavior: 'smooth', block: 'start'}));
+  document.querySelectorAll('#focus').forEach((s) => s.scrollIntoView({behavior: 'smooth', block: 'nearest'}));
 }
 
 dash.draw('board', (el) => {
-  const g = dash.data('issues');
+  const g = dash.data('issues'), h = dash.data('gmp');
   el.classList.toggle('dash-skeleton', g.status === 'loading');
   if (g.status !== 'ok') { el.replaceChildren(); return; }
-  const rows = shown(g.data.slice()), on = picked(rows);
+  const rows = shown(g.data.slice()), on = picked(rows), hist = h.status === 'ok' ? h.data : [];
   el.replaceChildren(...rows.map((r) => {
-    const b = press('button', 'ipo-tile ' + verdictClass(r.verdict), null, 'tile:' + r.id, () => select(r.id, true));
+    const b = press('ipo-tile ' + verdictClass(r.verdict), null, 'tile:' + r.id, () => select(r.id, 'tile:' + r.id));
     b.setAttribute('aria-pressed', String(!!on && on.id === r.id));
     const top = make('span', 'ipo-tile-top');
     top.append(cell(r, 'type', r.type || '', 'ipo-tag'), timeTag(r));
     const nums = make('span', 'ipo-tile-nums');
-    nums.append(cell(r, 'gmp_pct', pct(r.gmp_pct), 'ipo-tile-pct'), cell(r, 'gmp', inr(r.gmp), 'ipo-tag'));
-    b.append(top, cell(r, 'company', r.company || r.id, 'ipo-tile-name'), cell(r, 'verdict', r.verdict || 'No verdict', 'ipo-tile-verdict'), nums, meter(r, true));
-    if (clears(r)) b.append(make('span', 'ipo-star', '★ Clears your bar'));
+    nums.append(cell(r, 'gmp_pct', pct(r.gmp_pct), 'ipo-tile-pct'), cell(r, 'sub_overall', times(r.sub_overall), 'ipo-tag ipo-num'));
+    b.append(top, cell(r, 'company', r.company || r.id, 'ipo-tile-name'), cell(r, 'verdict', r.verdict || 'No verdict', 'ipo-tile-verdict'), nums, sparkline(historyOf(hist, r.id)), meter(r));
+    const marks = [state.watch.has(r.id) ? '★ Watching' : '', clears(r) ? '✓ Clears your bar' : ''].filter(Boolean).join('  ·  ');
+    if (marks) b.append(make('span', 'ipo-star', marks));
     return b;
   }));
 });
+
+function dial(r) {
+  const [low, high] = ruleFor(r), g = num(r.gmp_pct);
+  const top = Math.max(high * 2, (g || 0) * 1.12, state.bar * 1.1);
+  const a = d3.scaleLinear().domain([0, top]).range([-Math.PI / 2, Math.PI / 2]).clamp(true);
+  const box = make('div', 'ipo-dial');
+  const svg = d3.create('svg').attr('viewBox', '0 0 260 160').attr('role', 'img')
+    .attr('aria-label', 'Dial: GMP is ' + pct(r.gmp_pct) + ' of the top of the band. Borderline starts at ' + low + '%, Apply at ' + high + '%.');
+  const gEl = svg.append('g').attr('transform', 'translate(130,134)');
+  const arc = d3.arc().innerRadius(88).outerRadius(106).cornerRadius(3);
+  [[0, low, 'var(--color-bad)'], [low, high, 'var(--color-warn)'], [high, top, 'var(--color-ok)']].forEach(([from, to, c]) => {
+    gEl.append('path').attr('d', arc({startAngle: a(from) + 0.012, endAngle: a(to) - 0.012})).style('fill', c).style('opacity', 0.85);
+  });
+  [low, high].forEach((v) => {
+    const t = a(v) - Math.PI / 2;
+    gEl.append('text').attr('class', 'ipo-dial-tick').attr('x', Math.cos(t) * 120).attr('y', Math.sin(t) * 120 + 3).attr('text-anchor', 'middle').text(v + '%');
+  });
+  const mine = a(state.bar) - Math.PI / 2;
+  gEl.append('line').attr('x1', Math.cos(mine) * 82).attr('y1', Math.sin(mine) * 82).attr('x2', Math.cos(mine) * 110).attr('y2', Math.sin(mine) * 110)
+    .style('stroke', 'var(--ipo-accent-2)').style('stroke-width', 2.5).style('stroke-dasharray', '4 3');
+  const deg = g === null ? -90 : (a(g) * 180) / Math.PI;
+  const fresh = state.dialFor !== r.id;
+  const needle = gEl.append('g').attr('class', 'ipo-needle').style('transform', 'rotate(' + (fresh ? -90 : deg) + 'deg)');
+  needle.append('path').attr('d', 'M-4,0 L0,-80 L4,0 Z').style('fill', '#fff');
+  gEl.append('circle').attr('r', 7).style('fill', '#fff');
+  gEl.append('circle').attr('r', 3).style('fill', 'var(--color-panel)');
+  svg.append('text').attr('class', 'ipo-dial-pct').attr('x', 130).attr('y', 96).attr('text-anchor', 'middle').text(pct(r.gmp_pct));
+  svg.append('text').attr('class', 'ipo-dial-cap').attr('x', 130).attr('y', 156).attr('text-anchor', 'middle').text('GMP vs top of band');
+  box.append(svg.node());
+  if (fresh) {
+    state.dialFor = r.id;
+    requestAnimationFrame(() => requestAnimationFrame(() => needle.style('transform', 'rotate(' + deg + 'deg)')));
+  }
+  return box;
+}
+
+function steps(r) {
+  const today = todayIST(), ol = make('ol', 'ipo-steps');
+  [['Opens', 'open_date'], ['Closes', 'close_date'], ['Allotment', 'allot_date'], ['Listing', 'list_date']].forEach(([label, f]) => {
+    const iso = r[f] ? String(r[f]).slice(0, 10) : '';
+    const li = make('li', !iso ? '' : iso < today ? 'ipo-done' : iso === today ? 'ipo-now' : '');
+    li.append(make('b', '', label), cell(r, f, day(r[f]), 'ipo-num'));
+    ol.append(li);
+  });
+  return ol;
+}
 
 function chart(box, pts, unit, name) {
   const fmt = unit === 'pct' ? pct : inr, get = (p) => (unit === 'pct' ? p.gmp_pct : p.gmp);
@@ -434,24 +701,28 @@ function chart(box, pts, unit, name) {
   if (data.length < 2) { box.replaceChildren(make('p', 'ipo-muted', 'The chart appears once two days of readings are saved.')); return; }
   const tip = make('div', 'ipo-tip');
   tip.hidden = true;
-  const w = Math.max(220, box.clientWidth || 320), h = 180, m = {t: 14, r: 14, b: 26, l: 14};
+  const w = Math.max(240, box.clientWidth || 360), h = 200, m = {t: 16, r: 16, b: 28, l: 16};
   const x = d3.scaleLinear().domain([0, data.length - 1]).range([m.l, w - m.r]);
-  const lo = Math.min(0, d3.min(data, get)), hi = Math.max(unit === 'pct' ? 1 : 1, d3.max(data, get));
-  const y = d3.scaleLinear().domain([lo, hi * 1.1]).range([h - m.b, m.t]);
+  const lo = Math.min(0, d3.min(data, get)), hi = Math.max(1, d3.max(data, get));
+  const y = d3.scaleLinear().domain([lo, hi * 1.12]).range([h - m.b, m.t]);
   const first = data[0], last = data[data.length - 1];
   const svg = d3.create('svg').attr('viewBox', '0 0 ' + w + ' ' + h).attr('role', 'img')
     .attr('aria-label', 'GMP for ' + name + ' day by day, from ' + fmt(get(first)) + ' on ' + day(first.date) + ' to ' + fmt(get(last)) + ' on ' + day(last.date));
+  const id = 'ipo-g-' + Math.random().toString(36).slice(2, 8);
+  const grad = svg.append('defs').append('linearGradient').attr('id', id).attr('x1', 0).attr('x2', 0).attr('y1', 0).attr('y2', 1);
+  grad.append('stop').attr('offset', '0%').style('stop-color', 'var(--ipo-accent)').style('stop-opacity', 0.45);
+  grad.append('stop').attr('offset', '100%').style('stop-color', 'var(--ipo-accent)').style('stop-opacity', 0);
   [lo, hi].forEach((v) => {
-    svg.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', y(v)).attr('y2', y(v)).style('stroke', 'var(--cds-chart-grid, var(--color-border-line))');
-    svg.append('text').attr('x', m.l).attr('y', y(v) - 4).text(fmt(v));
+    svg.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', y(v)).attr('y2', y(v)).style('stroke', 'var(--cds-chart-grid)').style('stroke-dasharray', '3 4');
+    svg.append('text').attr('x', m.l).attr('y', y(v) - 5).text(fmt(v));
   });
   svg.append('text').attr('x', m.l).attr('y', h - 6).text(day(first.date));
   svg.append('text').attr('x', w - m.r).attr('y', h - 6).attr('text-anchor', 'end').text(day(last.date));
-  svg.append('path').attr('d', d3.area().x((p, i) => x(i)).y0(y(0)).y1((p) => y(get(p)))(data)).style('fill', dash.colors[0]).style('opacity', 0.16);
-  svg.append('path').attr('d', d3.line().x((p, i) => x(i)).y((p) => y(get(p)))(data)).style('fill', 'none').style('stroke', dash.colors[0]).style('stroke-width', 2.5).style('stroke-linejoin', 'round');
-  svg.selectAll('circle.ipo-dot').data(data).join('circle').attr('class', 'ipo-dot').attr('r', 3).attr('cx', (p, i) => x(i)).attr('cy', (p) => y(get(p))).style('fill', dash.colors[0]);
-  const hot = svg.append('circle').attr('r', 6).style('fill', dash.colors[0]).style('stroke', 'var(--color-panel)').style('stroke-width', 2).attr('cx', x(data.length - 1)).attr('cy', y(get(last)));
-  const show = (ev) => {
+  svg.append('path').attr('d', d3.area().x((p, i) => x(i)).y0(y(0)).y1((p) => y(get(p)))(data)).style('fill', 'url(#' + id + ')');
+  svg.append('path').attr('d', d3.line().x((p, i) => x(i)).y((p) => y(get(p)))(data)).style('fill', 'none').style('stroke', 'var(--ipo-accent)').style('stroke-width', 2.5).style('stroke-linejoin', 'round');
+  svg.selectAll('circle.ipo-pt').data(data).join('circle').attr('class', 'ipo-pt').attr('r', 3).attr('cx', (p, i) => x(i)).attr('cy', (p) => y(get(p))).style('fill', 'var(--ipo-accent-2)');
+  const hot = svg.append('circle').attr('r', 6).style('fill', 'var(--ipo-accent-2)').style('stroke', 'var(--color-panel)').style('stroke-width', 2).attr('cx', x(data.length - 1)).attr('cy', y(get(last)));
+  const showAt = (ev) => {
     const rect = box.getBoundingClientRect();
     const i = Math.max(0, Math.min(data.length - 1, Math.round(x.invert(((ev.clientX - rect.left) / Math.max(1, rect.width)) * w))));
     hot.attr('cx', x(i)).attr('cy', y(get(data[i])));
@@ -460,8 +731,8 @@ function chart(box, pts, unit, name) {
     const left = (x(i) / w) * rect.width;
     tip.style.left = Math.max(0, Math.min(rect.width - tip.offsetWidth, left - tip.offsetWidth / 2)) + 'px';
   };
-  box.onpointermove = show;
-  box.onpointerdown = show;
+  box.onpointermove = showAt;
+  box.onpointerdown = showAt;
   box.onpointerleave = () => { tip.hidden = true; hot.attr('cx', x(data.length - 1)).attr('cy', y(get(last))); };
   box.replaceChildren(svg.node(), tip);
 }
@@ -477,7 +748,7 @@ function subRow(r, label, field, top) {
   if (v !== null) {
     const fill = make('div', 'ipo-fill');
     fill.style.width = Math.min(100, (v / top) * 100) + '%';
-    fill.style.background = v >= 1 ? 'var(--color-ok)' : 'var(--color-warn)';
+    fill.style.background = v >= 1 ? 'linear-gradient(90deg,#1f9d68,var(--color-ok))' : 'linear-gradient(90deg,#b77d1e,var(--color-warn))';
     track.append(fill);
   }
   const one = make('div', 'ipo-one');
@@ -487,38 +758,20 @@ function subRow(r, label, field, top) {
   return row;
 }
 
-const TABS = [['verdict', 'Verdict'], ['gmp', 'GMP trend'], ['demand', 'Demand'], ['facts', 'Issue facts'], ['news', 'News']];
+const TABS = [['verdict', 'Overview'], ['gmp', 'GMP trend'], ['demand', 'Demand'], ['facts', 'Issue facts'], ['news', 'News']];
 
 function paneVerdict(r) {
   const p = make('div', 'ipo-pane');
-  const banner = make('div', 'ipo-banner ' + verdictClass(r.verdict));
-  const word = make('div', 'ipo-banner-word');
-  word.append(cell(r, 'verdict', r.verdict || 'No verdict'));
-  banner.append(word);
-  if (r.stage) banner.append(cell(r, 'stage', r.stage, 'ipo-muted'));
-  if (r.reason) banner.append(mark(make('p', '', r.reason), 'issues', 'reason', r.id));
-  if (r.flags) banner.append(mark(make('p', 'ipo-flags', 'Flags: ' + r.flags), 'issues', 'flags', r.id));
-  p.append(banner);
-
-  const [low, high] = ruleFor(r);
-  const wrap = make('div');
-  const head = make('p', 'ipo-label');
-  head.append('GMP against the rule: ', cell(r, 'gmp_pct', pct(r.gmp_pct)), clears(r) ? ' · ★ clears your bar of ' + state.bar + '%' : ' · below your bar of ' + state.bar + '%');
-  const scale = make('div', 'ipo-scale');
-  scale.append(make('span', '', 'Skip under ' + low + '%'), make('span', '', 'Borderline'), make('span', '', 'Apply from ' + high + '%'));
-  wrap.append(head, meter(r, false), scale);
-  p.append(wrap);
-
   const lot = num(r.lot_size), top = num(r.band_high), g = num(r.gmp);
   if (lot !== null && top !== null) {
     const min = num(r.min_invest) !== null ? Math.max(1, Math.round(num(r.min_invest) / (lot * top))) : 1;
     const lots = Math.max(min, Math.min(50, state.lots[r.id] || min));
     const box = make('div', 'ipo-calc');
     const stepper = make('div', 'ipo-stepper');
-    const less = press('button', 'ipo-step', '−', 'less:' + r.id, () => { state.lots[r.id] = lots - 1; dash.draw('focus'); refocus('less:' + r.id); });
+    const less = press('ipo-step', '−', 'less:' + r.id, () => { state.lots[r.id] = lots - 1; dash.draw('focus'); refocus('less:' + r.id); });
     less.setAttribute('aria-label', 'One lot fewer');
     less.disabled = lots <= min;
-    const more = press('button', 'ipo-step', '+', 'more:' + r.id, () => { state.lots[r.id] = lots + 1; dash.draw('focus'); refocus('more:' + r.id); });
+    const more = press('ipo-step', '+', 'more:' + r.id, () => { state.lots[r.id] = lots + 1; dash.draw('focus'); refocus('more:' + r.id); });
     more.setAttribute('aria-label', 'One lot more');
     more.disabled = lots >= 50;
     stepper.append(less, make('span', 'ipo-lots', lots + (lots === 1 ? ' lot' : ' lots')), more);
@@ -530,20 +783,26 @@ function paneVerdict(r) {
       make('p', 'ipo-muted', 'Allotment is not guaranteed in a subscribed issue, and listings often differ from the GMP.'));
     p.append(box);
   }
+  const dl = make('dl', 'ipo-kv');
+  fact(dl, 'Price band', [cell(r, 'band_low', inr(r.band_low)), ' to ', cell(r, 'band_high', inr(r.band_high))]);
+  fact(dl, 'Minimum application', [cell(r, 'min_invest', inr(r.min_invest))]);
+  fact(dl, 'Overall subscription', [cell(r, 'sub_overall', times(r.sub_overall))]);
+  fact(dl, 'Tracker readings', [cell(r, 'trackers', num(r.trackers) === null ? '—' : String(num(r.trackers)))]);
+  p.append(dl);
   return p;
 }
 
 function paneGmp(r, history) {
   const p = make('div', 'ipo-pane');
   const big = make('div', 'ipo-big');
-  big.append(cell(r, 'gmp', inr(r.gmp), 'ipo-big-num'), cell(r, 'gmp_pct', pct(r.gmp_pct)));
+  big.append(cell(r, 'gmp', inr(r.gmp), 'ipo-big-num'), cell(r, 'gmp_pct', pct(r.gmp_pct), 'ipo-num'));
   if (r.gmp_trend) big.append(cell(r, 'gmp_trend', r.gmp_trend, 'ipo-pill'));
   const range = make('p', 'ipo-muted');
   range.append('Tracker readings: ', cell(r, 'trackers', num(r.trackers) === null ? '—' : String(num(r.trackers))), '. Range ',
     cell(r, 'gmp_low', inr(r.gmp_low)), ' to ', cell(r, 'gmp_high', inr(r.gmp_high)), '. Read ', cell(r, 'gmp_time', stamp(r.gmp_time)), '.');
   const units = make('div', 'ipo-row');
   [['pct', '% of band'], ['inr', 'Rupees']].forEach(([k, label]) => {
-    const b = press('button', 'ipo-unit', label, 'unit:' + k, () => { state.unit = k; dash.draw('focus'); refocus('unit:' + k); });
+    const b = press('ipo-chip', label, 'unit:' + k, () => { state.unit = k; dash.draw('focus'); refocus('unit:' + k); });
     b.setAttribute('aria-pressed', String(state.unit === k));
     units.append(b);
   });
@@ -558,8 +817,8 @@ function paneDemand(r) {
   const p = make('div', 'ipo-pane');
   const subs = [r.sub_overall, r.sub_qib, r.sub_nii, r.sub_retail].map(num).filter((v) => v !== null);
   const top = Math.max(2, ...subs);
-  const head = make('p', 'ipo-label');
-  head.append('Times subscribed so far, read ', cell(r, 'sub_time', stamp(r.sub_time)), '. The black line is 1×, fully subscribed.');
+  const head = make('p', 'ipo-muted');
+  head.append('Times subscribed so far, read ', cell(r, 'sub_time', stamp(r.sub_time)), '. The white line is 1×, fully subscribed.');
   const sub = make('div', 'ipo-sub');
   sub.append(subRow(r, 'Overall', 'sub_overall', top), subRow(r, 'Retail', 'sub_retail', top), subRow(r, 'NII', 'sub_nii', top), subRow(r, 'QIB', 'sub_qib', top));
   const dl = make('dl', 'ipo-kv');
@@ -582,9 +841,6 @@ function paneFacts(r) {
   fact(dl, 'Shares on offer', [cell(r, 'shares_total', count(r.shares_total)), shortCount(r.shares_total)]);
   fact(dl, 'P/E at top of band', [cell(r, 'pe', num(r.pe) === null ? '—' : grouped(r.pe, 1) + '×')]);
   fact(dl, 'Exchange', [cell(r, 'exchange', r.exchange || '—')]);
-  fact(dl, 'Bidding', [cell(r, 'open_date', day(r.open_date)), ' to ', cell(r, 'close_date', day(r.close_date))]);
-  fact(dl, 'Allotment', [cell(r, 'allot_date', day(r.allot_date))]);
-  fact(dl, 'Listing', [cell(r, 'list_date', day(r.list_date))]);
   if (num(r.list_price) !== null) {
     fact(dl, 'Listed at', [cell(r, 'list_price', inr(r.list_price))]);
     fact(dl, 'Listing gain', [cell(r, 'list_gain_pct', pct(r.list_gain_pct))]);
@@ -599,15 +855,15 @@ function newsItem(n) {
   const top = make('div', 'ipo-news-top');
   top.append(mark(make('span', 'ipo-pill', n.impact || 'Neutral'), 'news', 'impact', n.id));
   if (n.weight) top.append(mark(make('span', 'ipo-tag', n.weight + ' weight'), 'news', 'weight', n.id));
-  top.append(mark(make('span', 'ipo-tag', n.company || 'Market'), 'news', 'company', n.id), mark(make('span', 'ipo-tag', day(n.date)), 'news', 'date', n.id));
+  top.append(mark(make('span', 'ipo-tag', n.company || 'Market'), 'news', 'company', n.id), mark(make('span', 'ipo-tag ipo-num', day(n.date)), 'news', 'date', n.id));
   const head = make('div', 'ipo-news-head'), url = safeUrl(n.url);
   const text = mark(make(url ? 'a' : 'span', '', n.headline || ''), 'news', 'headline', n.id);
   if (url) { text.href = url; text.target = '_blank'; text.rel = 'noopener noreferrer'; }
   head.append(text);
-  const why = make('div');
-  why.append('Probable impact: ', mark(make('span', '', n.why || 'Not assessed.'), 'news', 'why', n.id));
+  const why = make('div', 'ipo-why');
+  why.append(make('b', '', 'Probable impact: '), mark(make('span', '', n.why || 'Not assessed.'), 'news', 'why', n.id));
   li.append(top, head, why);
-  if (n.source) li.append(mark(make('div', 'ipo-muted', n.source), 'news', 'source', n.id));
+  if (n.source) li.append(mark(make('div', 'ipo-tag', n.source), 'news', 'source', n.id));
   return li;
 }
 function paneNews(r, news) {
@@ -618,37 +874,71 @@ function paneNews(r, news) {
   p.append(ul);
   return p;
 }
-const byNewest = (rows) => rows.slice().sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
 
 dash.draw('focus', (el) => {
   const g = dash.data('issues'), h = dash.data('gmp'), n = dash.data('news');
-  el.classList.toggle('dash-skeleton', g.status === 'loading');
   const r = g.status === 'ok' ? picked(shown(g.data.slice())) : null;
+  el.className = 'ipo-focus ' + (g.status === 'loading' ? 'dash-skeleton ' : '') + (r ? verdictClass(r.verdict) : '');
   if (!r) { el.replaceChildren(); return; }
   const news = n.status === 'ok' ? byNewest(n.data).filter((x) => x.slug === r.id) : [];
-  const history = (h.status === 'ok' ? h.data : []).filter((p) => p.slug === r.id)
-    .map((p) => ({date: p.date, gmp: num(p.gmp), gmp_pct: num(p.gmp_pct)})).sort((a, b) => String(a.date).localeCompare(String(b.date)));
+  const history = historyOf(h.status === 'ok' ? h.data : [], r.id);
 
   const head = make('div', 'ipo-focus-head');
-  const name = make('h3', 'ipo-focus-name');
+  const title = make('div', 'ipo-focus-title');
+  const name = make('h2', 'ipo-focus-name');
   name.append(cell(r, 'company', r.company || r.id));
-  head.append(name, cell(r, 'verdict', r.verdict || 'No verdict', 'ipo-pill ' + verdictClass(r.verdict)), cell(r, 'type', r.type || '', 'ipo-pill'), timeTag(r, 'ipo-pill'));
-  if (clears(r)) head.append(make('span', 'ipo-star', '★ Clears your bar'));
+  const watching = state.watch.has(r.id);
+  const star = press('ipo-watch', watching ? '★ Watching' : '☆ Watch', 'watch:' + r.id, () => {
+    if (state.watch.has(r.id)) state.watch.delete(r.id); else state.watch.add(r.id);
+    pref.set('watch', [...state.watch]);
+    redraw();
+    refocus('watch:' + r.id);
+  });
+  star.setAttribute('aria-pressed', String(watching));
+  title.append(name, star);
+  head.append(title, cell(r, 'type', r.type || '', 'ipo-pill ipo-none'), timeTag(r, 'ipo-pill ipo-none ipo-num'));
+  if (clears(r)) head.append(make('span', 'ipo-star', '✓ Clears your bar of ' + state.bar + '%'));
+
+  const hero = make('div', 'ipo-hero2');
+  const banner = make('div', 'ipo-banner');
+  const word = make('div', 'ipo-banner-word');
+  word.append(cell(r, 'verdict', r.verdict || 'No verdict'));
+  banner.append(word);
+  if (r.stage) banner.append(cell(r, 'stage', r.stage, 'ipo-tag'));
+  if (r.reason) banner.append(mark(make('p', '', r.reason), 'issues', 'reason', r.id));
+  if (r.flags) banner.append(mark(make('p', 'ipo-flags', 'Flags: ' + r.flags), 'issues', 'flags', r.id));
+  hero.append(dial(r), banner);
 
   const tabs = make('div', 'ipo-tabs');
   tabs.setAttribute('role', 'tablist');
   TABS.forEach(([k, label]) => {
-    const b = press('button', 'ipo-tab', k === 'news' && news.length ? label + ' (' + news.length + ')' : label, 'tab:' + k, () => { state.tab = k; dash.draw('focus'); refocus('tab:' + k); });
+    const b = press('ipo-tab', k === 'news' && news.length ? label + ' (' + news.length + ')' : label, 'tab:' + k, () => { state.tab = k; dash.draw('focus'); refocus('tab:' + k); });
     b.setAttribute('role', 'tab');
     b.setAttribute('aria-selected', String(state.tab === k));
     tabs.append(b);
   });
   const pane = state.tab === 'gmp' ? paneGmp(r, history) : state.tab === 'demand' ? paneDemand(r) : state.tab === 'facts' ? paneFacts(r) : state.tab === 'news' ? paneNews(r, news) : paneVerdict(r);
   pane.setAttribute('role', 'tabpanel');
-  el.replaceChildren(head, tabs, pane);
+  el.replaceChildren(head, hero, steps(r), tabs, pane);
 });
 
-const tint = (token, share) => 'color-mix(in srgb, var(' + token + ') ' + Math.round(Math.max(0, Math.min(1, share)) * 34) + '%, transparent)';
+dash.draw('bars', (el) => {
+  const g = dash.data('issues');
+  if (g.status !== 'ok') { el.replaceChildren(...(g.status === 'error' ? [make('p', 'ipo-muted', 'The saved numbers did not load.')] : [])); return; }
+  const f = state.metric, isGmp = f === 'gmp_pct';
+  const rows = shown(g.data.slice()).sort((a, b) => (num(b[f]) ?? -Infinity) - (num(a[f]) ?? -Infinity));
+  const peak = Math.max(isGmp ? 30 : 2, ...rows.map((r) => num(r[f]) || 0)) * 1.05;
+  el.replaceChildren(...rows.map((r) => {
+    const row = make('div', 'ipo-bar-row ' + (isGmp ? verdictClass(r.verdict) : num(r[f]) !== null && num(r[f]) >= 1 ? 'ipo-apply' : 'ipo-borderline'));
+    const track = make('div', 'ipo-bar-track'), v = num(r[f]);
+    if (v !== null && v > 0) { const fill = make('div', 'ipo-bar-fill'); fill.style.width = Math.min(100, (v / peak) * 100) + '%'; track.append(fill); }
+    (isGmp ? ruleFor(r) : [1]).forEach((t) => { const tick = make('div', 'ipo-bar-tick'); tick.style.left = Math.min(100, (t / peak) * 100) + '%'; track.append(tick); });
+    row.append(press('ipo-link', r.company || r.id, 'bar:' + r.id, () => select(r.id, 'tile:' + r.id)), track, cell(r, f, isGmp ? pct(r[f]) : times(r[f])));
+    return row;
+  }));
+});
+
+const tint = (token, share) => 'color-mix(in srgb, var(' + token + ') ' + Math.round(Math.max(0, Math.min(1, share)) * 42) + '%, transparent)';
 dash.draw('rows', (tb) => {
   const g = dash.data('issues');
   const rows = g.status === 'ok' ? shown(g.data.slice()) : [], on = picked(rows);
@@ -656,13 +946,13 @@ dash.draw('rows', (tb) => {
     const tr = make('tr', on && on.id === r.id ? 'ipo-on' : '');
     tr.dataset.key = r.id;
     const name = make('td');
-    name.append(press('button', 'ipo-link', r.company || r.id, 'row:' + r.id, () => select(r.id, true)));
+    name.append(press('ipo-link', r.company || r.id, 'row:' + r.id, () => select(r.id, 'tile:' + r.id)));
     const v = make('td');
     v.append(make('span', 'ipo-pill ' + verdictClass(r.verdict), r.verdict || 'No verdict'));
     const g1 = make('td', '', pct(r.gmp_pct)), gp = num(r.gmp_pct);
     if (gp !== null) g1.style.background = gp > 0 ? tint('--color-ok', gp / 60) : tint('--color-bad', 0.4);
     const sub = (f) => { const td = make('td', '', times(r[f])), x = num(r[f]); if (x !== null) td.style.background = tint('--color-ok', Math.log10(1 + x) / Math.log10(51)); return td; };
-    tr.append(name, v, g1, sub('sub_overall'), sub('sub_retail'), sub('sub_nii'), sub('sub_qib'), make('td', '', day(r.close_date)));
+    tr.append(name, v, g1, sub('sub_overall'), sub('sub_retail'), sub('sub_nii'), sub('sub_qib'), make('td', '', inr(r.min_invest)), make('td', '', day(r.close_date)));
     return tr;
   }));
 });
@@ -671,12 +961,12 @@ const newsShown = (rows) => byNewest(rows).filter((r) => !state.impact || String
 dash.draw('news', (ul) => {
   const n = dash.data('news');
   ul.classList.toggle('dash-skeleton', n.status === 'loading');
-  if (n.status === 'error') { ul.replaceChildren(make('li', 'ipo-none', 'The news items did not load. Refresh the page to try again.')); return; }
+  if (n.status === 'error') { ul.replaceChildren(make('li', 'ipo-none', 'The news items did not load. Use the reload button to try again.')); return; }
   ul.replaceChildren(...(n.status === 'ok' ? newsShown(n.data) : []).map(newsItem));
 });
 
 function messages() {
-  const g = dash.data('issues'), n = dash.data('news');
+  const g = dash.data('issues'), n = dash.data('news'), run = runRow();
   const rows = g.status === 'ok' ? g.data : [];
   const flags = {
     error: g.status === 'error',
@@ -686,42 +976,55 @@ function messages() {
   };
   document.querySelectorAll('[data-ipo-msg]').forEach((p) => { p.hidden = !flags[p.dataset.ipoMsg]; });
   document.querySelectorAll('[data-ipo-live]').forEach((sec) => { sec.hidden = flags.error || flags.empty || flags.none; });
+  const due = slotNear(-1), ran = run ? new Date(run.ran_at) : null;
+  const late = !!(due && ran && !isNaN(ran) && ran.getTime() < due.getTime() - 5 * 6e4 && Date.now() > due.getTime() + 40 * 6e4);
+  document.querySelectorAll('[data-ipo-fresh]').forEach((b) => b.classList.toggle('ipo-late', late));
+  document.querySelectorAll('[data-ipo-spinner]').forEach((s) => s.classList.toggle('ipo-spin', g.status === 'loading' || !!g.refreshing));
 }
 dash.onData(messages);
 
 function redraw() {
-  document.querySelectorAll('[data-ipo-type]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.ipoType === state.type)));
-  document.querySelectorAll('[data-ipo-closed]').forEach((b) => b.setAttribute('aria-pressed', String(state.closed)));
-  document.querySelectorAll('[data-ipo-sort]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.ipoSort === state.sort)));
-  document.querySelectorAll('[data-ipo-impact]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.ipoImpact === state.impact)));
+  const sync = (sel, on) => document.querySelectorAll(sel).forEach((b) => b.setAttribute('aria-pressed', String(on(b))));
+  sync('[data-ipo-type]', (b) => b.dataset.ipoType === state.type);
+  sync('[data-ipo-closed]', () => state.closed);
+  sync('[data-ipo-watchlist]', () => state.watchOnly);
+  sync('[data-ipo-sort]', (b) => b.dataset.ipoSort === state.sort);
+  sync('[data-ipo-order]', (b) => b.dataset.ipoOrder === state.sort);
+  sync('[data-ipo-metric]', (b) => b.dataset.ipoMetric === state.metric);
+  sync('[data-ipo-impact]', (b) => b.dataset.ipoImpact === state.impact);
   messages();
-  dash.draw('board');
-  dash.draw('focus');
-  dash.draw('rows');
+  ['board', 'focus', 'bars', 'rows', 'news', 'rule'].forEach((d) => dash.draw(d));
 }
-document.querySelectorAll('[data-ipo-root]').forEach((root) => root.style.setProperty('--ipo-accent', dash.colors[0]));
-document.querySelectorAll('[data-ipo-type]').forEach((b) => b.addEventListener('click', () => { state.type = b.dataset.ipoType; redraw(); }));
-document.querySelectorAll('[data-ipo-closed]').forEach((b) => b.addEventListener('click', () => { state.closed = !state.closed; redraw(); }));
-document.querySelectorAll('[data-ipo-sort]').forEach((b) => b.addEventListener('click', () => {
-  const k = b.dataset.ipoSort;
-  if (state.sort === k) state.dir = -state.dir;
+const on = (sel, ev, fn) => document.querySelectorAll(sel).forEach((b) => b.addEventListener(ev, () => fn(b)));
+const sortBy = (k, toggle) => {
+  if (state.sort === k && toggle) state.dir = -state.dir;
   else { state.sort = k; state.dir = k === 'company' || k === 'close_date' || k === 'verdict' ? 1 : -1; }
   redraw();
-}));
-document.querySelectorAll('[data-ipo-impact]').forEach((b) => b.addEventListener('click', () => { state.impact = b.dataset.ipoImpact; redraw(); dash.draw('news'); }));
-document.querySelectorAll('#ipo-q').forEach((q) => q.addEventListener('input', () => { state.q = q.value; redraw(); }));
+};
+on('[data-ipo-view]', 'click', (b) => show(b.dataset.ipoView));
+on('[data-ipo-type]', 'click', (b) => { state.type = b.dataset.ipoType; redraw(); });
+on('[data-ipo-closed]', 'click', () => { state.closed = !state.closed; redraw(); });
+on('[data-ipo-watchlist]', 'click', () => { state.watchOnly = !state.watchOnly; redraw(); });
+on('[data-ipo-sort]', 'click', (b) => sortBy(b.dataset.ipoSort, true));
+on('[data-ipo-order]', 'click', (b) => sortBy(b.dataset.ipoOrder, false));
+on('[data-ipo-metric]', 'click', (b) => { state.metric = b.dataset.ipoMetric; redraw(); });
+on('[data-ipo-impact]', 'click', (b) => { state.impact = b.dataset.ipoImpact; redraw(); });
+on('#ipo-q', 'input', (q) => { state.q = q.value; redraw(); });
+on('[data-ipo-refresh]', 'click', () => { if (dash.refresh) ['issues', 'gmp', 'news', 'run'].forEach((id) => dash.refresh(id)); });
 document.querySelectorAll('#ipo-bar').forEach((s) => {
   s.value = String(state.bar);
   s.addEventListener('input', () => {
     state.bar = +s.value;
     pref.set('bar', state.bar);
-    dash.draw('my-bar');
-    dash.draw('board');
-    dash.draw('focus');
+    ['my-bar', 'board', 'focus'].forEach((d) => dash.draw(d));
   });
 });
+const fromHash = () => { const h = (location.hash || '').slice(1); if (VIEWS.includes(h) && h !== state.view) show(h, false); };
+addEventListener('hashchange', fromHash);
+fromHash();
 setInterval(() => {
   document.querySelectorAll('[data-ipo-until]').forEach((t) => { if (t.ipoRow) t.textContent = until(t.ipoRow).text; });
+  dash.draw('next-check');
 }, 30000);
 
 </script>
